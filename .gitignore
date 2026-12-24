@@ -1,0 +1,9 @@
+node_modules/
+dist-dev/
+ui/gen/
+ui/am.js
+app/src/main/assets/www/
+app/src/debug/
+build/
+.gradle/
+local.properties

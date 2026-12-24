@@ -1,0 +1,29 @@
+title: Splash screen
+---
+<div ref="{{stage}}" onClick="{{replay}}" style="position: absolute; inset: 0; overflow: hidden; background: {{paper}}; cursor: pointer">
+<span data-p1 aria-hidden="true" style="position: absolute; left: 130px; top: calc(50% - 76px); width: 152px; height: 60%; border-radius: 76px 76px 0 0; background: {{lay}}; transform: translate3d(0,130%,0); will-change: transform; display: block"></span>
+<span data-o1 aria-hidden="true" style="position: absolute; left: -354px; top: calc(50% - 560px); width: 1120px; height: 1120px; border-radius: 50%; background: {{lay}}; visibility: hidden; will-change: transform; display: block"></span>
+<span data-p2 aria-hidden="true" style="position: absolute; left: 130px; top: calc(50% - 76px); width: 152px; height: 60%; border-radius: 76px 76px 0 0; background: {{under}}; transform: translate3d(0,130%,0); will-change: transform; display: block"></span>
+<span data-o2 aria-hidden="true" style="position: absolute; left: -354px; top: calc(50% - 560px); width: 1120px; height: 1120px; border-radius: 50%; background: {{under}}; visibility: hidden; will-change: transform; display: block"></span>
+<div data-disc style="position: absolute; left: 140px; top: calc(50% - 66px); width: 132px; height: 132px; will-change: transform"><span data-cook class="s1" aria-hidden="true" style="position: absolute; inset: 0; background: {{paper}}; will-change: transform; display: block"></span>
+<div data-logo role="img" aria-label="Dante" style="position: absolute; left: 21px; top: 31px; transform: scale(1.9); will-change: transform"><svg aria-hidden="true" width="90" height="71" viewBox="0 0 548.33 430.93" style="display: block; overflow: visible"><path d="M284.27,87.09c35.78,13.53-17.93,31.31-35.62,65.22s-24.07,30.6-41.76,64.51S162.7,253.57,174.7,289.9c13.06,39.54,41.57,17.19,77.45,38.33s39.47,15,75.35,36.19S391,372.2,382.74,413c-7.9,38.86-28.39,2.91-67.91-.33s-38.25-18.7-77.77-21.95-40.06,3.25-79.58,0-39.18-7.37-78.7-10.62S14.87,419.4,2.43,381.75c-13-39.21,28.89-25.05,57.49-54.84s18.19-39.79,46.8-69.58,32.13-26.41,60.74-56.19,39.59-20.86,60-56.74C249.9,105.07,245.64,72.48,284.27,87.09Z" fill="{{c0}}"></path><path d="M347.47,52.8c34.39,11.2-15.05,34.08-30.27,66.89S301.29,152.18,286.07,185s-49.53,34.36-36.6,68.14c14.08,36.77,39.39,19.33,74.21,37.71s34,20,68.79,38.36,86.23-5.9,80.2,33c-5.75,37-45.15-9.33-82.61-10.66s-37.9,10.89-75.37,9.57-37.58,2-75.05.72-37.12-11.23-74.59-12.55S97.58,385,84.17,350c-14-36.46,30.72-32.43,56.42-61.82s24-30.85,49.74-60.24,20.15-34.26,45.85-63.65,37.95-18.85,55.56-53.7C311.69,71.12,310.34,40.71,347.47,52.8Z" fill="{{c1}}"></path><path d="M425.44,1.83C459.12,11.72,403.2,39,389.37,71.27S384.79,107.5,371,139.76s-40.66,29.31-27.16,61.71c14.7,35.27,34.68,10.28,69,27.13s30.15,25.3,64.45,42.14,75.48-4.38,70.73,33.54c-4.52,36.1-38.29-6-74.67-6.2S436.81,313.25,400.43,313s-36.39-.37-72.77-.59S291.4,292.81,255,292.59s-49.47,38.91-63.47,5.33c-14.58-35,8.58-30.42,32.68-59.66s36.72-18.85,60.82-48.09,21.79-31.14,45.9-60.38,34.29-24.68,50.14-59.1C400.36,28.83,389.08-8.85,425.44,1.83Z" fill="{{c2}}"></path></svg></div></div>
+</div>
+===
+  constructor(props) { super(props); this.state = { x: 0 }; }
+  stage = el => { if (el && !this.el) { this.el = el; this.run(); } };
+  componentWillUnmount() { clearTimeout(this.tm); }
+  /* the logo lands on one flat colour, a column rises and catches it in a cookie shape, then opens into the next screen */
+  run() {
+    const q = n => this.el.querySelector('[data-' + n + ']'), done = d => { clearTimeout(this.tm); if (this.props.done) this.tm = setTimeout(this.props.done, d); };
+    this.el.querySelectorAll('*').forEach(n => n.getAnimations().forEach(a => a.cancel())); if (this.calm()) return done(900);
+    const go = (n, F, duration, delay, easing) => n.animate(F, { duration, delay, easing, fill: 'both' }), ease = 'cubic-bezier(.2,0,0,1)', T = 620, O = T + 400;
+    [...q('logo').querySelectorAll('path')].forEach((n, i) => go(n, [{ transform: 'translate(' + (i - 1) * -70 + 'px,' + (50 - i * 10) + 'px)', opacity: 0 }, { opacity: 1, offset: .4 }, { transform: 'none', opacity: 1 }], 460, i * 50, 'cubic-bezier(.2,1.3,.4,1)'));
+    go(q('logo'), [{ transform: 'scale(1.9)' }, { transform: 'scale(1)' }], 420, T + 60, ease);
+    ['1', '2'].forEach((n, i) => { go(q('p' + n), [{ transform: 'translate3d(0,130%,0)' }, { transform: 'translate3d(0,0,0)' }], 420, T + i * 90, ease); go(q('o' + n), [{ transform: 'scale(.1357)', visibility: 'visible' }, { transform: 'scale(1)', visibility: 'visible' }], 460, O + i * 90, 'cubic-bezier(.5,0,.1,1)').effect.updateTiming({ fill: 'forwards' }); });
+    go(q('cook'), [{ transform: 'rotate(0deg)' }, { transform: 'rotate(120deg)' }], 1000, T, ease);
+    go(q('disc'), [{ transform: 'scale(1)' }, { transform: 'scale(1.12)', offset: .35 }, { transform: 'scale(0)' }], 420, O + 130, 'cubic-bezier(.4,0,.8,.4)'); done(O + 540);
+  }
+  renderVals() {
+    const k = this.k0 = this.k0 || this.tok('home'), [, c, h] = this.okl(k.own ? k.c[0] : k.accent), n = c < .035 ? .12 : 1;
+    return { ...k, ambientOn: 0, drift: 'none', stage: this.stage, replay: () => { if (this.props.done) this.props.done(); else this.run(); }, paper: this.lch(.85, .15 * n, h), lay: this.lch(.7, .14 * n, h + 65), under: k.t[0], c0: this.lch(.6, .13 * n, h + 65), c1: this.lch(.44, .13 * n, h), c2: this.lch(.25, .07 * n, h) };
+  }

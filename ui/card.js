@@ -1,0 +1,16 @@
+// A few lines of a song as a picture to share. The same routine draws the preview and the finished picture.
+const shapes = n => Array.from({ length: 120 }, (_, i) => { const t = i / 60 * Math.PI, r = (1 + .06 * Math.cos(n * t)) / 1.06; return [r * Math.cos(t), r * Math.sin(t)]; });
+const CK = shapes(9);
+/* o: lines, title, artist, image, colours C, font F, logo paths, look 0 to 2 */
+export function card(g, W, H, o) {
+  const k = W / 1080, h = H / k, C = o.C, M = 92, post = h < 1500, by = o.look === 1; g.setTransform(k, 0, 0, k, 0, 0); g.imageSmoothingQuality = 'high'; g.globalAlpha = 1; const bg = by ? C.ac : C.bg, tx = by ? C.on : C.tx, mu = by ? C.on : C.mu; g.fillStyle = bg; g.fillRect(0, 0, 1080, h);
+  if (o.look === 2 && o.im) { const s = Math.max(1080 / o.im.width, h / o.im.height); g.drawImage(o.im, 540 - o.im.width * s / 2, h / 2 - o.im.height * s / 2, o.im.width * s, o.im.height * s); g.globalAlpha = .74; g.fillStyle = C.bg; g.fillRect(0, 0, 1080, h); g.globalAlpha = 1; }
+  if (o.look === 0) { g.globalAlpha = .5; g.lineWidth = 5; g.strokeStyle = C.s3; for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(1080 - 60, h - 180, 120 + i * 74, 0, 7); g.stroke(); } g.globalAlpha = 1; }
+  const font = (s, w) => { g.font = (w || 700) + ' ' + s + 'px ' + o.F; }, cut = (t, m) => { if (g.measureText(t).width <= m) return t; while (t.length > 1 && g.measureText(t + '…').width > m) t = t.slice(0, -1); return t.trimEnd() + '…'; };
+  /* the song: cover in a cookie shape, name and artist */
+  const top = post ? 92 : 210, r = 74, cx = M + r, cy = top + r; g.save(); g.beginPath(); CK.forEach((p, i) => g[i ? 'lineTo' : 'moveTo'](cx + p[0] * r, cy + p[1] * r)); g.closePath(); g.clip(); g.fillStyle = C.s3; g.fillRect(cx - r, cy - r, 2 * r, 2 * r); if (o.im) { const s = Math.max(2 * r / o.im.width, 2 * r / o.im.height); g.drawImage(o.im, cx - o.im.width * s / 2, cy - o.im.height * s / 2, o.im.width * s, o.im.height * s); } g.restore();
+  g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.fillStyle = tx; font(42); g.fillText(cut(o.title, 1080 - 2 * M - 2 * r - 34), cx + r + 34, cy - 4); g.fillStyle = mu; font(34, 600); g.fillText(cut(o.artist, 1080 - 2 * M - 2 * r - 34), cx + r + 34, cy + 46);
+  /* the words, as large as fit */
+  const y0 = top + 2 * r + (post ? 60 : 110), y1 = h - (post ? 150 : 240), max = 1080 - 2 * M; let s = post ? 104 : 128, L; for (; s > 30; s -= 3) { font(s); L = []; for (const l of o.lines) { let c = ''; for (const w of l.split(/\s+/)) { const z = c ? c + ' ' + w : w; if (c && g.measureText(z).width > max) { L.push(c); c = w; } else c = z; } L.push(c); L.push(null); } L.pop(); const hh = L.reduce((a, l) => a + (l === null ? s * .34 : s * 1.14), 0); if (hh <= y1 - y0 && L.every(l => l === null || g.measureText(l).width <= max)) { let y = y0 + (y1 - y0 - hh) * (post ? .5 : .42) + s * .86; g.fillStyle = by ? C.on : C.ac; L.forEach(l => { if (l === null) { y += s * .34; return; } g.fillText(l, M, y); y += s * 1.14; }); break; } }
+  g.save(); g.translate(M, h - (post ? 112 : 172)); g.scale(.1, .1); o.logo.forEach((d, i) => { g.fillStyle = by ? C.on : [mu, C.ac, tx][i % 3]; g.fill(d); }); g.restore(); g.fillStyle = tx; font(34); g.fillText('Dante', M + 74, h - (post ? 74 : 134));
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The S Pen button. Priority 1 is one press, 2 is two presses; the rest can be chosen in Samsung's S Pen settings. The waves are for later pens -->
+<remote-actions version="1.2">
+    <action id="play_pause" label="@string/play" priority="1" trigger_key="CTRL_LEFT+P"><preference name="gesture" value="click" /></action>
+    <action id="next_song" label="@string/next" priority="2" trigger_key="CTRL_LEFT+N"><preference name="gesture" value="double_click|swipe_right" /></action>
+    <action id="previous_song" label="@string/prev" priority="3" trigger_key="CTRL_LEFT+B"><preference name="gesture" value="swipe_left" /></action>
+    <action id="like_song" label="@string/like" priority="4" trigger_key="CTRL_LEFT+L"><preference name="gesture" value="circle_cw" /></action>
+    <action id="forward" label="@string/ahead" priority="5" trigger_key="CTRL_LEFT+F" />
+    <action id="rewind" label="@string/back10" priority="6" trigger_key="CTRL_LEFT+R" />
+</remote-actions>

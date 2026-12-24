@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><string name="app_name">Dante</string><string name="tile">Shuffle Dante</string><string name="w_big">Now playing</string><string name="w_bar">Player bar</string><string name="w_cover">Cover</string><string name="w_heat">Nine circles</string><string name="prev">Previous song</string><string name="next">Next song</string><string name="play">Play or pause</string><string name="like">Like this song</string><string name="ahead">Skip ahead 10 seconds</string><string name="back10">Skip back 10 seconds</string></resources>

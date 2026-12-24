@@ -1,0 +1,25 @@
+title: Gesture guide
+---
+<style>
+.gm{animation:var(--k) 2.2s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes gx{0%,12%{transform:translateX(26px)}70%,100%{transform:translateX(-26px)}}
+@keyframes gr{0%,12%{transform:translateX(-26px)}70%,100%{transform:translateX(26px)}}
+@keyframes gu{0%,12%{transform:translateY(18px)}70%,100%{transform:translateY(-18px)}}
+@keyframes gn{0%,12%{transform:translateY(-18px)}70%,100%{transform:translateY(18px)}}
+@keyframes gt{0%,14%,28%,42%,100%{transform:scale(1)}7%,35%{transform:scale(.6)}}
+@keyframes gh{0%,10%{transform:scale(1)}25%,75%{transform:scale(1.5)}90%,100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.gm{animation:none}}
+</style>
+<div style="position: absolute; inset: 0; overflow-y: auto; scrollbar-width: none; box-sizing: border-box; padding: 44px 16px 28px; display: flex; flex-direction: column; gap: 16px">
+<header style="flex: none; height: 50px; display: flex; align-items: center; gap: 14px; padding: 0"><button aria-label="Back" onClick="{{goBack}}" style="[[IB]]; border-radius: 50%; background: var(--s2)">[[i:back]]</button><h1 class="h1" style="font-size: 30px">Gestures</h1></header>
+<div style="flex: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><sc-for list="{{cards}}" as="c" hint-placeholder-count="10"><section style="height: 164px; box-sizing: border-box; padding: 16px 18px; border-radius: 28px; background: var(--sf); display: flex; flex-direction: column; justify-content: space-between"><svg aria-hidden="true" width="100%" height="68" viewBox="0 0 150 68" fill="none" stroke="var(--mu)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{ c.d }}" opacity=".55"></path><g style="--k: {{ c.k }}"><circle class="gm" cx="75" cy="34" r="9" fill="var(--ac)" stroke="none" style="transform-box: fill-box; transform-origin: center"></circle></g></svg><span style="display: flex; flex-direction: column; gap: 1px"><span style="font-size: 15px; font-weight: 700">{{ c.t }}</span><span style="font-size: 14px; line-height: 1.25; color: var(--mu)">{{ c.s }}</span></span></section></sc-for></div>
+</div>
+===
+  constructor(props) { super(props); this.state = { x: 0 }; }
+  renderVals() {
+    const k = this.tok('home'), B = 'M51 4h48a8 8 0 0 1 8 8v44a8 8 0 0 1-8 8H51a8 8 0 0 1-8-8V12a8 8 0 0 1 8-8z', W = 'M22 20h106a12 12 0 0 1 12 12v4a12 12 0 0 1-12 12H22a12 12 0 0 1-12-12v-4a12 12 0 0 1 12-12z', L = 'M12 14h126M12 34h126M12 54h126';
+    return { ...k, ...this.dock('', k), cards: [
+      ['Change song', 'Swipe the cover', 'gx', B], ['Skip 10 seconds', 'Double-tap a side', 'gt', B + 'M75 4v60'], ['Close the player', 'Swipe down', 'gn', B], ['Open the queue', 'Swipe up on the player', 'gu', B],
+      ['Song actions', 'Press and hold', 'gh', B], ['Mini player', 'Sideways, or up to open', 'gx', W], ['Switch tabs', 'Slide along the tab bar', 'gr', W + 'M42.500 20v28M75 20v28M107.500 20v28'], ['Library sections', 'Swipe the list sideways', 'gx', L],
+      ['Choose several', 'Hold a song, then slide along the covers', 'gn', L], ['Arrange sections', 'Hold Songs, Albums or Artists', 'gh', L], ['Edit the queue', 'Right: next. Left: remove', 'gr', L], ['Go back', 'Swipe in from the left edge', 'gr', B + 'M49 4v60']].map(x => ({ t: x[0], s: x[1], k: x[2], d: x[3] })) };
+  }

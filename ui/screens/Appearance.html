@@ -1,0 +1,49 @@
+title: Appearance
+tall: 1
+h: 2098
+---
+<div style="position: relative; padding: 44px 0 28px; display: flex; flex-direction: column; gap: 8px">
+<header style="height: 50px; margin-bottom: 8px; display: flex; align-items: center; gap: 14px; padding: 0 16px"><button aria-label="Back" onClick="{{goBack}}" style="[[IB]]; border-radius: 50%; background: var(--s2)">[[i:back]]</button><h1 class="h1" style="font-size: 30px">Appearance</h1></header>
+<section class="cd" style="padding: 18px 16px 18px"><div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 8px"><sc-for list="{{themes}}" as="t" hint-placeholder-count="8"><button onClick="{{ t.pick }}" aria-pressed="{{ t.on }}" style="border: 0; padding: 0; background: none; color: inherit; font: inherit; font-size: 14px; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 7px; cursor: pointer"><span aria-hidden="true" style="position: relative; box-sizing: border-box; width: 100%; height: 124px; border-radius: 24px; overflow: hidden; background: {{ t.bg }}; box-shadow: {{ t.ring }}; display: block"><span style="position: absolute; left: 12px; top: 14px; width: 40px; height: 8px; border-radius: 4px; background: {{ t.tx }}"></span><span style="position: absolute; left: 12px; top: 32px; right: 12px; height: 40px; border-radius: 12px; background: {{ t.art }}"></span><span style="position: absolute; left: 12px; right: 12px; bottom: 12px; height: 26px; border-radius: 13px; background: {{ t.sf }}"></span><span style="position: absolute; left: 17px; bottom: 17px; width: 24px; height: 16px; border-radius: 8px; background: {{ t.ac }}"></span><span style="position: absolute; right: 17px; bottom: 17px; width: 16px; height: 16px; border-radius: 6px; background: {{ t.tc }}"></span></span>{{ t.label }}</button></sc-for></div></section>
+<section style="flex: none"><h2 class="h3">Colour</h2><div class="gr">
+<button class="it" role="switch" aria-checked="{{master}}" onClick="{{flip}}" style="min-height: 92px; padding: 14px 18px 14px 14px; gap: 16px; background: var(--pc); color: var(--op)"><img class="cv s1" src="{{now.src}}" alt="" style="width: 64px; height: 64px"><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 18px; line-height: 1.2; font-weight: 700">Colours from the cover</span><span class="el" style="font-size: 14px">{{gradText}}</span></span><span class="tr"><span class="kb">[[i:check:16]]</span></span></button>
+<sc-if value="{{master}}"><sc-for list="{{gradGroup}}" as="g">
+[[ROWS]]</sc-for></sc-if>
+<sc-if value="{{flat}}"><div class="it" style="padding: 16px 20px 18px; flex-direction: column; align-items: stretch; gap: 14px"><span style="font-weight: 600">Accent colour</span><div style="display: flex; justify-content: space-between"><sc-for list="{{swatches}}" as="w" hint-placeholder-count="7"><button aria-label="{{ w.n }}" aria-pressed="{{ w.on }}" onClick="{{ w.pick }}" style="width: 44px; height: 44px; border: 0; border-radius: {{ w.r }}; background: {{ w.c }}; color: #17180c; display: grid; place-items: center; cursor: pointer"><sc-if value="{{ w.on }}">[[i:check:22]]</sc-if></button></sc-for></div></div></sc-if>
+</div></section>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="3"><section style="flex: none"><h2 class="h3">{{ g.t }}</h2><div class="gr">
+[[ROWS]]</div></section></sc-for>
+</div>
+===
+  constructor(props) { super(props); this.state = {}; }
+  cur(n, d) { return DB.opt(n, d); }
+  put(n, x) { this.props.setStore(n, x); }
+  row(r, k) {
+    let [ty, n, s, d, min, max, unit] = r; const v = n === 'Stop playing after' ? Math.max(0, Math.ceil((DB.p.timer - Date.now()) / 6e4)) : this.cur(n, d), A = ACT[n], o = { n, s: A && ty === 'v' ? A.s ? A.s() : s : s, op: 1, isT: ty === 't', isV: ty === 'v', isS: ty === 's', isC: ty === 'c', icon: null };
+    if (ty === 't') Object.assign(o, { on: !!v, flip: () => this.put(n, v ? 0 : 1) });
+    if (ty === 's') Object.assign(o, { v, min, max, s: (min < 0 && v > 0 ? '+' : '') + (v === 0 && s ? s : (unit === '×' ? (v / 100).toFixed(2) + '×' : v + ' ' + unit)), set: e => this.put(n, +e.target.value), f: (v - min) / (max - min) });
+    if (ty === 'c') Object.assign(o, { opts: this.seg(s, v, x => this.put(n, x), k) });
+    if (ty === 'v') { o.open = d ? this.nav(d[0], d[1]) : A ? () => A.go(this) : () => {}; o.icon = min || null; o.pl = min ? '14px' : '20px'; const ti = (this.tn = (this.tn || 0) + 1) % 5; o.ibg = 'var(--k' + (ti + 1) + ')'; o.ifg = 'var(--j' + (ti + 1) + ')'; o.ibr = ['23px', '15px', '23px 23px 23px 8px', '15px', '8px 23px 23px 23px'][ti]; }
+    return o;
+  }
+  change(n, x) { if (this.props.set) this.props.set(n, x); else this.setState({ [n]: x }); }
+  renderVals() {
+    const k = this.tok('home'), s = this.state, sel = s.theme ?? this.props.theme ?? 'dark', T = this.TH;
+    const tile = (id, label) => { const t0 = id === 'system' ? 'dark' : id, own = this.SEED[t0], z = this.pal(t0, k.master ? DB.av(k.art)[6] : k.accent, '', !k.master), t = [z.bg, z.sf, z.s2, z.tx, z.mu], L = T.light, y = id === sel; return { label, on: y, pick: () => this.change('theme', id), op: 1, bg: id === 'system' ? 'linear-gradient(115deg,' + L[0] + ' 50%,' + t[0] + ' 50.5%)' : t[0], tx: id === 'system' ? L[3] : t[3], mu: id === 'system' ? L[4] : t[4], sf: id === 'system' ? '#77757e' : t[2], ac: z.ac, art: z.pc, tc: z.tc, ring: y ? 'inset 0 0 0 3px var(--ac)' : 'inset 0 0 0 1px var(--ln)' }; };
+    const w = (n, key, sub) => { const on = k.gx[key] !== false; return { n, s: sub, op: 1, isT: true, isV: false, isS: false, isC: false, icon: null, on, flip: () => this.change('gx', { ...k.gx, [key]: !on }) }; };
+    const R = r => this.row(r, k), m = k.master;
+    return {
+      ...k, ...this.dock('', k), flat: !m,
+      themes: [['system', 'System'], ['light', 'Light'], ['dark', 'Dark'], ['amoled', 'AMOLED'], ['plain', 'Plain light'], ['plaindark', 'Plain dark'], ['material', 'Moss'], ['inferno', 'Inferno'], ['purgatorio', 'Purgatorio'], ['paradiso', 'Paradiso'], ['lilac', 'Lilac'], ['slate', 'Slate'], ['cobalt', 'Cobalt'], ['pop', 'Pop']].map(x => tile(x[0], x[1])),
+      flip: () => this.change('gradient', !m), 
+      gradText: m ? k.now.t ? 'Now from ' + k.now.t : 'Every screen follows the cover' : 'Off. Dante keeps one colour.',
+      gradGroup: [{ rows: [
+        { n: 'Style', op: 1, isC: true, isT: false, isV: false, isS: false, icon: null, opts: this.seg(['Tonal', 'Glow', 'Mesh', 'Full'], k.style, x => this.change('gstyle', x), k) },
+        ...(k.style === 'Tonal' ? [] : [{ n: 'Strength', op: 1, isS: true, isT: false, isV: false, isC: false, icon: null, s: k.depth + ' %', v: k.depth, f: (k.depth - 10) / 90, min: 10, max: 100, set: e => this.change('depth', +e.target.value) }]),
+        w('Now playing and lyrics', 'player', 'Fills the screen with the cover colour'), w('Home, library and settings', 'home', 'Tints every screen'), w('Mini player', 'mini', 'Coloured bar above the tabs'),
+        ...(k.style === 'Tonal' ? [] : [R(['t', 'Slow drift', 'Colours move gently while music plays', 1]), R(['t', 'Protect readability', 'Dims colours that clash with text', 1])])] }],
+      swatches: [['Dante lime', '#dcfd35'], ['Ember', '#ff6a35'], ['Amber', '#ffc021'], ['Teal', '#3fe3d5'], ['Blue', '#7aa6ff'], ['Violet', '#bd95ff'], ['Rose', '#ff7d96']].map(x => ({ n: x[0], c: x[1], on: k.accent === x[1], pick: () => this.change('accent', x[1]), r: k.accent === x[1] ? '14px' : '50%' })),
+      groups: [{ t: 'Schedule', rows: [R(['t', 'Dark theme at night', '20:00 to 06:00', 0]), R(['t', 'Pure black in battery saver', 'Switches to AMOLED', 1])] },
+        { t: 'Layout', rows: [R(['c', 'Player style', ['Shapes', 'Card', 'Full cover', 'Vinyl'], 'Shapes']), R(['c', 'Seek bar', ['Wavy', 'Loudness', 'Line'], 'Wavy']), R(['c', 'Cover corners', ['Square', 'Soft', 'Round'], 'Soft']), R(['c', 'Album grid', ['2 across', '3 across', 'List'], '2 across']), R(['t', 'Show file format', 'FLAC, bit depth and sample rate', 1])] }]
+    };
+  }

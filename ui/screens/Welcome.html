@@ -1,0 +1,70 @@
+title: Welcome
+---
+<style>
+.on svg,.par svg{overflow:visible}
+.par{animation:sw 6s ease-in-out infinite alternate}
+@keyframes sw{from{transform:translateY(-7px)}to{transform:translateY(9px)}}
+.par path{transition:transform .3s cubic-bezier(.2,.8,.3,1)}
+.par .ly0{transform:translate(calc(var(--mx,0)*-46px),calc(var(--my,0)*-30px))}
+.par .ly1{transform:translate(calc(var(--mx,0)*-6px),calc(var(--my,0)*-4px))}
+.par .ly2{transform:translate(calc(var(--mx,0)*40px),calc(var(--my,0)*28px))}
+.ly0,.ly1,.ly2{transform-box:fill-box;transform-origin:center}
+.on .ly0,.on .ly1,.on .ly2{animation:ly 1.3s ease-in-out infinite}.on .ly1{animation-delay:.14s}.on .ly2{animation-delay:.28s}
+@keyframes ly{50%{transform:translateY(-34px) scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.on .ly0,.on .ly1,.on .ly2,.par{animation:none}}
+</style>
+<header style="position: absolute; left: 14px; right: 20px; top: 44px; height: 48px; display: flex; align-items: center; justify-content: space-between">
+<button aria-label="Back" onClick="{{back}}" style="[[IB]]; border-radius: 50%; background: var(--s2); visibility: {{backVis}}">[[i:back]]</button>
+<div aria-hidden="true" style="display: flex; gap: 6px"><sc-for list="{{dots}}" as="d" hint-placeholder-count="4"><span style="width: {{ d.w }}; height: 8px; border-radius: 4px; background: {{ d.c }}; display: block; transition: width .3s"></span></sc-for></div>
+<button onClick="{{skip}}" style="height: 48px; padding: 0 4px; border: 0; background: none; color: inherit; font: inherit; font-weight: 600; cursor: pointer">Skip</button>
+</header>
+<div ref="{{stage}}" style="position: absolute; left: 24px; right: 24px; top: 108px; bottom: 32px; display: flex; flex-direction: column">
+<sc-if value="{{s0}}" hint-placeholder-val="{{ true }}">
+<div data-up style="flex: 1; display: grid; place-items: center"><div class="par">[[pulse:318]]</div></div>
+<div data-up style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 28px"><h1 style="margin: 0; font-size: 44px; line-height: .98; font-weight: 700; font-stretch: 125%; letter-spacing: -0.03em; text-wrap: balance">Your music, on your phone</h1><p style="margin: 0; font-size: 17px; line-height: 1.4; color: var(--mu); text-wrap: pretty">Dante plays the files you already own. No account, no streaming, no internet needed.</p></div>
+</sc-if>
+<sc-if value="{{s1}}" hint-placeholder-val="{{ false }}">
+<div data-up style="display: flex; flex-direction: column; gap: 12px; padding: 26px 0 30px"><h1 style="margin: 0; font-size: 38px; line-height: 1; font-weight: 700; font-stretch: 125%; letter-spacing: -0.03em; text-wrap: balance">Let Dante find your songs</h1><p style="margin: 0; font-size: 17px; line-height: 1.4; color: var(--mu)">Android will ask you to confirm each one.</p></div>
+<div data-up style="flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 28px; gap: 12px"><sc-for list="{{perms}}" as="r" hint-placeholder-count="3"><button role="switch" aria-checked="{{ r.on }}" onClick="{{ r.flip }}" style="height: 96px; border: 0; padding: 0 18px; border-radius: 28px; background: var(--sf); color: inherit; font: inherit; text-align: left; display: flex; align-items: center; gap: 16px; cursor: pointer">[[i:r.d:27]]<span style="flex: 1; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 17px; font-weight: 700">{{ r.n }}</span><span style="font-size: 14px; color: var(--mu)">{{ r.s }}</span></span><span class="tr"><span class="kb">[[i:check:16]]</span></span></button></sc-for></div>
+</sc-if>
+<sc-if value="{{s2}}" hint-placeholder-val="{{ false }}">
+<div data-up style="display: flex; flex-direction: column; gap: 12px; padding: 26px 0 24px"><h1 style="margin: 0; font-size: 38px; line-height: 1; font-weight: 700; font-stretch: 125%; letter-spacing: -0.03em">Pick your look</h1><p style="margin: 0; font-size: 17px; line-height: 1.4; color: var(--mu)">You can change this later in Appearance.</p></div>
+<div data-up style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 14px 0 28px; gap: 22px">
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 10px"><sc-for list="{{looks}}" as="t" hint-placeholder-count="8"><button onClick="{{ t.pick }}" aria-pressed="{{ t.on }}" style="border: 0; padding: 0; background: none; color: inherit; font: inherit; font-size: 14px; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 8px; cursor: pointer"><span aria-hidden="true" style="position: relative; width: 80px; height: 80px; border-radius: {{ t.r }}; background: {{ t.bg }}; box-shadow: {{ t.ring }}; display: block"><span style="position: absolute; left: 22px; top: 22px; width: 36px; height: 36px; border-radius: 50%; background: {{ t.ac }}; display: block"></span></span>{{ t.label }}</button></sc-for></div>
+<button role="switch" aria-checked="{{master}}" onClick="{{flip}}" style="height: 104px; border: 0; padding: 0 18px; border-radius: 28px; background: var(--pc); color: var(--op); font: inherit; text-align: left; display: flex; align-items: center; gap: 14px; cursor: pointer"><img src="{{now.src}}" alt="" style="width: 64px; height: 64px; border-radius: 20px; display: block"><span style="flex: 1; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 17px; font-weight: 700">Colours from the cover</span><span style="font-size: 14px">Dante follows each song</span></span><span class="tr"><span class="kb">[[i:check:16]]</span></span></button>
+</div>
+</sc-if>
+<sc-if value="{{sf}}" hint-placeholder-val="{{ false }}">
+<div data-up style="display: flex; flex-direction: column; gap: 12px; padding: 26px 0 30px"><h1 style="margin: 0; font-size: 38px; line-height: 1; font-weight: 700; font-stretch: 125%; letter-spacing: -0.03em; text-wrap: balance">Let Dante help</h1><p style="margin: 0; font-size: 17px; line-height: 1.4; color: var(--mu)">Turn on what you like, or skip. Everything is in Settings later.</p></div>
+<div data-up style="flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 28px; gap: 12px"><sc-for list="{{feats}}" as="r" hint-placeholder-count="3"><button role="switch" aria-checked="{{ r.on }}" onClick="{{ r.flip }}" style="min-height: 104px; border: 0; padding: 14px 18px; border-radius: 28px; background: var(--sf); color: inherit; font: inherit; text-align: left; display: flex; align-items: center; gap: 16px; cursor: pointer">[[i:r.d:27]]<span style="flex: 1; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 17px; font-weight: 700">{{ r.n }}</span><span style="font-size: 14px; line-height: 1.35; color: var(--mu)">{{ r.s }}</span></span><span class="tr"><span class="kb">[[i:check:16]]</span></span></button></sc-for></div>
+</sc-if>
+<sc-if value="{{s3}}" hint-placeholder-val="{{ false }}">
+<div data-up style="flex: 1; display: grid; place-items: center"><div class="{{pulse}}">[[pulse:210]]</div></div>
+<div data-up style="display: flex; flex-direction: column; gap: 14px; padding-bottom: 28px"><h1 style="margin: 0; font-size: 64px; line-height: .95; font-weight: 700; font-stretch: 125%; letter-spacing: -0.04em; font-variant-numeric: tabular-nums">{{count}}</h1><p style="margin: 0; font-size: 17px; line-height: 1.4; color: var(--mu)">{{scan}}</p><div aria-hidden="true" style="height: 12px; border-radius: 6px; background: var(--s2)"><div style="width: {{pct}}; min-width: 12px; height: 12px; border-radius: 6px; background: var(--ac)"></div></div></div>
+</sc-if>
+<sc-if value="{{canBack}}"><button class="b2" onClick="{{bring}}" style="height: 60px; border-radius: 30px; margin-bottom: 10px">[[i:restore:24]]Restore a backup</button></sc-if>
+<button data-cta onClick="{{next1}}" style="flex: none; height: 64px; border: 0; border-radius: 32px; background: var(--ac); color: var(--on); font: inherit; font-size: 18px; font-weight: 700; cursor: pointer">{{cta}}</button>
+</div>
+===
+  constructor(props) { super(props); this.state = { step: +((props && props.step) || 0), p: { a: 1, n: 1 }, f: { c: 0, l: 1, b: 1 }, n: 0 }; }
+  stage = el => { if (el && !this.el) { this.el = el; this.ls = this.state.step; this.enter(); } };
+  componentDidUpdate() { const o = this.ls; this.ls = this.state.step; if (o !== undefined && o !== this.ls) this.enter(this.ls > o ? 1 : -1); }
+  componentWillUnmount() { clearInterval(this.iv); }
+  enter(d) { const E = [...this.el.querySelectorAll('[data-up]')]; if (d && !this.calm()) E.forEach((n, i) => n.animate([{ opacity: 0, transform: 'translateX(' + d * (120 + i * 60) + 'px) scale(.96)' }, { opacity: 1, transform: 'none' }], { duration: 460, easing: 'cubic-bezier(.2,.85,.25,1)', fill: 'backwards' })); else this.rise(E); clearInterval(this.iv); if (this.state.step === 4) { let i = 0; this.iv = setInterval(() => { if (DB.scanning) return; i++; this.setState({ n: this.calm() ? DB.L.length : Math.round(DB.L.length * (1 - Math.pow(1 - i / 30, 2))) }); if (i >= 30 || this.calm()) { clearInterval(this.iv); this.setState({ ok: true }); } }, 50); } }
+  change(n, x) { if (this.props.set) this.props.set(n, x); else this.setState({ [n]: x }); }
+  end() { DB.setUi('seen', 1); DB.setUi('ask8', 1); this.props.go('home'); }
+  scanStep() { if (DB.perm && !DB.L.length) DB.scan(); this.setState({ step: 4 }); }
+  renderVals() {
+    const k = this.tok('home'), s = this.state, i = s.step, m = k.master, sel = s.theme ?? this.props.theme ?? 'dark', on = i === 4 && !s.ok;
+    return {
+      ...k, ...this.dock('', k), ambientOn: i === 2 ? k.ambientOn : 0, drift: i === 2 ? k.drift : 'none', stage: this.stage, s0: i === 0, s1: i === 1, s2: i === 2, sf: i === 3, s3: i === 4,
+      dots: [0, 1, 2, 3, 4].map(x => ({ w: x === i ? '26px' : '8px', c: x === i ? 'var(--tx)' : this.hx(k.t[3], .28) })), backVis: i ? 'visible' : 'hidden', back: () => this.setState({ step: Math.max(0, i - 1) }), skip: () => i === 3 ? this.scanStep() : this.end(),
+      canBack: i === 4 && DB.L.length > 0 && !on, bring: async () => { if (await restoreFrom(this)) this.end(); },
+      cta: on ? 'Continue in background' : ['Get started', 'Allow and continue', 'Continue', 'Scan my music', 'Open Dante'][i], next1: async () => { if (i === 4) return this.end(); if (i === 3) { DB.put('Complete my songs', s.f.c); if (s.f.c) DB.put('Use the internet', 'Wi-Fi'); DB.put('Automatic backup', s.f.b ? 'Weekly' : 'Off'); return this.scanStep(); } if (i === 1 && s.p.a) { if (!await DB.ask()) this.say('You can allow it later from Home'); if (s.p.n) DB.call('askNotes'); } this.setState({ step: i + 1 }); },
+      perms: [['a', 'Music and audio', 'Needed to find and play your files', this.P.disc], ['n', 'Notifications', 'Controls on the lock screen', this.P.bell]].map(x => { const y = !!s.p[x[0]]; return { n: x[1], s: x[2], d: x[3], on: y, flip: () => this.setState({ p: { ...s.p, [x[0]]: y ? 0 : 1 } }), bg: y ? 'var(--ac)' : 'var(--s2)', ring: y ? 'none' : 'inset 0 0 0 2px var(--mu)', x: y ? '18px' : '4px', k: y ? '#ffffff' : 'var(--mu)' }; }),
+      feats: [['c', 'Complete my songs', 'Finds missing covers, lyrics and details online, on Wi-Fi. Sends names only, never your files.', this.P.web], ['b', 'Back up every week', 'Playlists, likes and settings, in Documents/Dante', this.P.backup]].map(x => ({ n: x[1], s: x[2], d: x[3], on: !!s.f[x[0]], flip: () => this.setState({ f: { ...s.f, [x[0]]: s.f[x[0]] ? 0 : 1 } }) })),
+      looks: [['system', 'System'], ['light', 'Light'], ['dark', 'Dark'], ['amoled', 'AMOLED'], ['plain', 'Plain light'], ['plaindark', 'Plain dark'], ['inferno', 'Inferno'], ['paradiso', 'Paradiso']].map(x => { const t = this.TH[x[0] === 'system' ? 'dark' : x[0]], y = sel === x[0]; return { label: x[1], on: y, pick: () => this.change('theme', x[0]), r: y ? '26px' : '40px', bg: x[0] === 'system' ? 'linear-gradient(115deg,#f3f2f5 50%,#111114 50.500%)' : t[0], ac: t[6], ring: y ? '0 0 0 3px var(--bg),0 0 0 6px var(--tx)' : 'inset 0 0 0 1px ' + this.hx(k.t[3], .25) }; }),
+      flip: () => this.change('gradient', !m), gBg: m ? 'rgba(255,255,255,.36)' : 'var(--mu)', gX: m ? '18px' : '4px', gK: m ? '#ffffff' : 'var(--bg)',
+      pulse: on ? 'on' : '', count: s.n.toLocaleString('en-US'), scan: on ? 'songs so far' : DB.L.length ? 'songs found in ' + DB.folders.length + (DB.folders.length === 1 ? ' folder' : ' folders') + '. Dante is ready.' : DB.perm ? 'songs found. Copy music to your phone and scan again.' : 'songs yet. Dante still needs access to your music.', pct: DB.L.length ? s.n / DB.L.length * 100 + '%' : on ? '8%' : '100%'
+    };
+  }

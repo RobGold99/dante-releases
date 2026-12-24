@@ -1,0 +1,17 @@
+Dante plays the songs already on your phone. No account, no ads, no streaming.
+
+<b>Nine circles</b>: Dante listens to a few seconds of every song and sorts your library from Still to Inferno. Drag the heat slider to your mood and press shuffle.
+
+<b>Mood map</b>: your library as a map, calm to wild and old to new. Draw a line across it and hear the songs along it.
+
+<b>It can DJ</b>: songs are mixed beat on beat. Party builds a whole set, and the set can be saved as one audio file.
+
+<b>Memory lane</b>: open any month and play what you were playing then.
+
+<b>Scratch the cover, guess your own songs, let two songs fight for your top 50, seal a playlist until a day you choose.</b>
+
+<b>Skip the intro</b>: any song can start later, end sooner or play louder. The file stays as it is.
+
+<b>Amharic</b>: the whole app speaks it, and Amharic songs can be found with English letters.
+
+Dante stays offline until you ask it to look something up. Then it sends song titles and artist names to LRCLIB, MusicBrainz, the Cover Art Archive, Deezer and iTunes. Your files, playlists and history stay on the phone.

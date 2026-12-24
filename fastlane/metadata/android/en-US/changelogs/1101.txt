@@ -1,0 +1,8 @@
+The first version on F-Droid.
+
+- A new look, with covers cut to a shape that fits the song
+- Mood map and Memory lane
+- Save a party as one audio file
+- Songs can start later, end sooner or play louder
+- Undo, and earlier queues that come back at the same second
+- One-hand mode

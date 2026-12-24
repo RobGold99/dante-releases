@@ -1,0 +1,9 @@
+title: Tab bar and mini player
+noroot: 1
+h: 176
+---
+<div onPointerDown="{{tap}}" style="{{vars}}; transition: {{cx}}; user-select: none; -webkit-user-select: none; position: relative; width: 412px; height: {{hh}}; overflow: hidden; pointer-events: {{pe}}; background: {{dockBg}}; color: var(--tx); font-family: var(--ff), Roboto, sans-serif; font-size: 15px; line-height: 1.3">
+[[CSS]][[DOCK]]</div>
+===
+  constructor(props) { super(props); this.state = { x: 0 }; }
+  renderVals() { const k = this.tok('home'), f = !!this.props.float; return { ...k, ...this.dock(this.props.active || 'Home', k), hh: DB.H + 'px', pe: f ? 'none' : 'auto', dockBg: f ? 'transparent' : 'var(--bg)' }; }

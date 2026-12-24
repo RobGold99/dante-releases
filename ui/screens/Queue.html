@@ -1,0 +1,48 @@
+title: Play queue
+---
+<span ref="{{ref}}" hidden></span>
+<div onScroll="{{onS}}" style="position: absolute; inset: 0; overflow-y: auto; scrollbar-width: none; box-sizing: border-box; padding: 44px 0 24px; display: flex; flex-direction: column">
+<header data-pull style="touch-action: pan-down; flex: none; height: 50px; margin-bottom: 14px; display: flex; align-items: center; gap: 3px; padding: 0 16px"><button aria-label="Close queue" onClick="{{goBack}}" style="[[IB]]; border-radius: 50%; background: var(--sf)">[[i:down:28]]</button><h1 class="h1" style="flex: 1; margin-left: 12px; font-size: 28px">Queue</h1><button aria-label="Earlier queues" onClick="{{old1}}" style="[[IB]]; border-radius: 24px 10px 10px 24px; background: var(--sf)">[[i:pClo]]</button><button aria-label="Save queue as playlist" onClick="{{save}}" style="[[IB]]; border-radius: 10px; background: var(--sf)">[[i:save]]</button><button aria-label="More options" onClick="{{more}}" style="[[IB]]; border-radius: 10px 24px 24px 10px; background: var(--sf)">[[i:more]]</button></header>
+<section data-pull data-now style="touch-action: pan-down; flex: none; min-height: 116px; box-sizing: border-box; margin: 0 16px; padding: 12px 16px 12px 12px; border-radius: 28px; background: var(--ac); color: var(--on); display: flex; align-items: center; gap: 16px">
+<img class="cv" src="{{now.src}}" alt="" style="width: 92px; height: 92px; border-radius: 20px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 20px; line-height: 1.15; font-weight: 700; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">{{now.song}}</span><span class="el" style="font-size: 15px">{{now.a}}</span></div>
+<button aria-label="{{playLabel}}" onClick="{{togglePlay}}" style="[[IB]]; width: 56px; height: 56px; border-radius: 20px; background: var(--on); color: var(--ac)">[[f:playIcon:30]]</button>
+</section>
+<div style="display: flex; align-items: baseline; justify-content: space-between; padding: 22px 24px 12px"><h2 class="hb">Next up</h2><span class="tn" style="font-size: 15px; color: var(--mu)">{{leftT}}</span></div>
+<div class="gr" style="gap: 0; padding-bottom: {{pad}}">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="8">
+<div data-row="{{ r.n }}" style="content-visibility: auto; contain-intrinsic-size: 380px 74px; flex: none; position: relative; height: 74px">
+<span data-l aria-hidden="true" style="pointer-events: none; position: absolute; left: 0; top: 0; bottom: 3px; padding: 0 20px; border-radius: 24px; background: var(--tc); color: var(--ot); display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; opacity: 0">[[i:after:22]]Next</span><span data-r aria-hidden="true" style="pointer-events: none; position: absolute; right: 0; top: 0; bottom: 3px; padding: 0 20px; border-radius: 24px; background: var(--sc); color: var(--os); display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; opacity: 0">Remove[[i:x:22]]</span>
+<div data-g="row" class="{{ r.cls }}" style="position: relative; height: 71px; padding: 0 4px 0 10px">
+<button onClick="{{ r.play }}" style="flex: 1; min-width: 0; height: 71px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; display: flex; align-items: center; gap: 13px; cursor: pointer"><img class="cv" src="{{ r.src }}" alt="" style="width: 50px; height: 50px; border-radius: 15px"><span style="min-width: 0; display: flex; flex-direction: column"><span class="el" style="font-weight: 600">{{ r.song }}</span><span class="el" style="font-size: 14px; color: var(--mu)">{{ r.a }} &middot; {{ r.dur }}</span></span></button>
+<button aria-label="Remove from queue" onClick="{{ r.remove }}" style="[[IB]]; width: 42px; color: var(--mu)">[[i:x:22]]</button><button data-g="grip" data-own data-still aria-label="Drag to reorder" style="touch-action: none; [[IB]]; width: 42px; cursor: grab; color: var(--mu)">[[i:grip:24]]</button>
+</div>
+</div>
+</sc-for>
+</div></div>
+===
+  constructor(props) { super(props); this.state = { lim: 12 }; }
+  gest() {
+    const H = 74, all = n => [...n.closest('[data-row]').parentElement.querySelectorAll('[data-row]')];
+    return {
+      row: { can: a => a === 'x' && this.opt('Swipe songs in the queue', 1),
+        move: (x, y, n) => { n.style.transform = 'translateX(' + x + 'px)'; const w = n.parentElement, p = Math.min(1, Math.abs(x) / 100); w.querySelector('[data-l]').style.opacity = x > 0 ? p : 0; w.querySelector('[data-r]').style.opacity = x < 0 ? p : 0; },
+        end: async (x, y, v, n) => { const w = n.parentElement, k = w.dataset.row, clr = () => { w.querySelector('[data-l]').style.opacity = 0; w.querySelector('[data-r]').style.opacity = 0; }; if (Math.abs(x) < 110 && Math.abs(v) < .5) { clr(); return this.glide(n, 'none'); } this.buzz();
+          if (x > 0) { await this.glide(n, 'none', 200); clr(); this.top(k); } else { await this.glide(n, 'translateX(-430px)', 160); clr(); if (!this.calm()) await w.animate([{ height: H + 'px' }, { height: '0px' }], { duration: 150, easing: 'ease-out' }).finished.catch(() => {}); this.drop(k); } } },
+      grip: { can: a => a === 'y',
+        move: (x, y, n) => { const w = n.closest('[data-row]'), L = all(n), i = L.indexOf(w), j = Math.max(0, Math.min(L.length - 1, i + Math.round(y / H))); if (this.jj !== undefined && this.jj !== j) this.buzz(5); this.jj = j; w.style.zIndex = 5; w.style.transform = 'translateY(' + y + 'px) scale(1.02)'; n.closest('[data-g=row]').style.background = 'var(--s3)'; L.forEach((m, q) => { if (m !== w) { m.style.transition = this.calm() ? 'none' : 'transform .18s'; m.style.transform = q > i && q <= j ? 'translateY(-74px)' : q < i && q >= j ? 'translateY(74px)' : ''; } }); },
+        end: async (x, y, v, n) => { const w = n.closest('[data-row]'), L = all(n), i = L.indexOf(w), j = this.jj ?? i, k = w.dataset.row; this.jj = undefined; await this.glide(w, 'translateY(' + (j - i) * H + 'px)', 140); L.forEach(m => { m.style.transition = 'none'; m.style.transform = ''; m.style.zIndex = ''; m.lastElementChild.style.background = ''; }); const p = DB.p, q = p.q.slice(), g = q.splice(+k, 1)[0]; q.splice(p.i + 1 + j, 0, g); DB.order(q, p.i); } }
+    };
+  }
+  componentDidUpdate() { const o = this.lo; this.lo = DB.p.q; if (o !== this.lo && this.el) this.el.querySelectorAll('[data-row],[data-row] > [data-g]').forEach(n => { n.getAnimations().forEach(a => a.cancel()); n.style.transform = ''; }); }
+  ref = el => { if (el) this.el = el.parentElement; };
+  more = (e, h) => { const n = e.currentTarget; if (n.scrollTop + n.clientHeight * 2.5 > this.state.lim * h + 300 && this.state.lim < 9000) this.setState({ lim: this.state.lim + 30 }); };
+  back() { return DB.wasQ(); }
+  top(n) { const p = DB.p, old = p.q.slice(), i = p.i, q = old.slice(), g = q.splice(+n, 1)[0], u = this.back(); q.splice(i + 1, 0, g); DB.order(q, i); this.say('Plays next', u); }
+  drop(n) { const p = DB.p, old = p.q.slice(), i = p.i, q = old.slice(), u = this.back(); q.splice(+n, 1); DB.order(q, i); this.say('Removed from queue', u); }
+  componentWillUnmount() { clearTimeout(this.ty); }
+  renderVals() {
+    const k = this.tok('player'), p = DB.p, rest = p.q.slice(p.i + 1);
+    return { ...k, ...this.dock('', k), ref: this.ref, pClo: this.P.clock, old1: () => { const L = DB.earlier(); this.props.sheet({ title: 'Earlier queues', sub: L.length ? 'Pick one up where it stopped' : '', text: L.length ? [] : ['When you start something else, the queue you had is kept here with the exact spot.'], rows: L.map(e => { const s1 = DB.S.get(e.q[e.i]) || DB.S.get(e.q.find(k => DB.S.has(k))); return { ly: 1, l: DB.qName(e), d: e.party ? this.P.party : this.P.clock, s: DB.when(e.at) + ' · ' + DB.many(e.q.filter(k => DB.S.has(k))).split(',')[0] + ' · ' + s1.t + ', ' + DB.mmss(e.pos), go: () => { DB.back1(e); DB.flash('Back where you were'); } }; }) }); }, onS: e => this.more(e, 74), pad: Math.max(0, rest.length - this.state.lim) * 74 + 'px', leftT: rest.length + (rest.length === 1 ? ' song' : ' songs'), rows: rest.slice(0, this.state.lim).map((q, j) => { const n = p.i + 1 + j; return { ...this.a(q), n, cls: 'it' + (j ? '' : ' a') + (j === rest.length - 1 ? ' z' : ''), play: () => { Object.assign(p, { i: n, id: q, pos: 0, at: performance.now(), playing: true }); DB.call('jump', n); DB.bump(); }, remove: () => this.drop(n) }; }),
+      save: () => p.q.length ? this.listSheet(p.q) : this.say('The queue is empty'), more: () => this.props.sheet({ title: 'Queue', sub: DB.many(p.q), rows: [{ l: p.shuf ? 'Turn shuffle off' : 'Shuffle what is left', d: this.P.shuffle, go: () => { const u = this.back(); DB.shuffle(); this.say(DB.p.shuf ? 'Shuffle on' : 'Shuffle off', u); } }, { l: 'Clear what is next', d: this.P.trash, go: () => { const u = this.back(); DB.order(p.q.slice(0, p.i + 1), p.i); this.say('Queue cleared', u); } }] }) };
+  }

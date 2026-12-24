@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- used only by Online.kt, and only while "Use the internet" is on -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- asked for only by "Lock screen player" and "Start with the car" -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <!-- setting a ringtone, asked for only when one is cut; and a reminder when a time capsule opens, also after a restart -->
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+    <queries><package android:name="com.instagram.android" /><intent><action android:name="android.intent.action.SENDTO" /><data android:scheme="mailto" /></intent></queries>
+    <application android:name=".App" android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:theme="@style/Dante" android:allowBackup="true" android:requestLegacyExternalStorage="true" android:supportsRtl="false" android:hardwareAccelerated="true">
+        <activity android:name=".DanteActivity" android:exported="true" android:launchMode="singleTask" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|uiMode|density|fontScale|locale|layoutDirection|navigation" tools:ignore="DiscouragedApi,LockedOrientationActivity">
+            <intent-filter><action android:name="com.samsung.android.support.REMOTE_ACTION" /></intent-filter>
+            <meta-data android:name="com.samsung.android.support.REMOTE_ACTION" android:resource="@xml/spen" />
+        </activity>
+        <!-- one icon per colour; exactly one is switched on. The first keeps the old name, so the icon on the home screen stays where it is after an update -->
+        <activity-alias android:name=".MainActivity" android:targetActivity=".DanteActivity" android:exported="true" android:enabled="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter><intent-filter><action android:name="android.intent.action.MUSIC_PLAYER" /><category android:name="android.intent.category.DEFAULT" /></intent-filter></activity-alias>
+        <activity-alias android:name=".IconBlue" android:targetActivity=".DanteActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_blue" android:label="@string/app_name"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter><intent-filter><action android:name="android.intent.action.MUSIC_PLAYER" /><category android:name="android.intent.category.DEFAULT" /></intent-filter></activity-alias>
+        <activity-alias android:name=".IconCoral" android:targetActivity=".DanteActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_coral" android:label="@string/app_name"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter><intent-filter><action android:name="android.intent.action.MUSIC_PLAYER" /><category android:name="android.intent.category.DEFAULT" /></intent-filter></activity-alias>
+        <activity-alias android:name=".IconViolet" android:targetActivity=".DanteActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_violet" android:label="@string/app_name"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter><intent-filter><action android:name="android.intent.action.MUSIC_PLAYER" /><category android:name="android.intent.category.DEFAULT" /></intent-filter></activity-alias>
+        <activity-alias android:name=".IconMint" android:targetActivity=".DanteActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_mint" android:label="@string/app_name"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter><intent-filter><action android:name="android.intent.action.MUSIC_PLAYER" /><category android:name="android.intent.category.DEFAULT" /></intent-filter></activity-alias>
+        <activity-alias android:name=".IconNight" android:targetActivity=".DanteActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/ic_night" android:label="@string/app_name"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter><intent-filter><action android:name="android.intent.action.MUSIC_PLAYER" /><category android:name="android.intent.category.DEFAULT" /></intent-filter></activity-alias>
+        <activity android:name=".LockActivity" android:exported="false" android:theme="@style/Show" android:launchMode="singleInstance" android:taskAffinity="" android:excludeFromRecents="true" android:screenOrientation="portrait" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|uiMode|keyboardHidden|density" tools:ignore="DiscouragedApi,LockedOrientationActivity" />
+        <activity android:name=".StandActivity" android:exported="false" android:theme="@style/Show" android:launchMode="singleTop" android:screenOrientation="sensorLandscape" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|uiMode|keyboardHidden|density" />
+        <meta-data android:name="com.google.android.gms.car.application" android:resource="@xml/car" />
+        <receiver android:name=".Car" android:exported="true"><intent-filter><action android:name="android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED" /></intent-filter></receiver>
+        <provider android:name=".ArtProvider" android:authorities="${applicationId}.art" android:exported="true" tools:ignore="ExportedContentProvider" />
+        <service android:name=".PlaybackService" android:exported="true" android:foregroundServiceType="mediaPlayback"><intent-filter><action android:name="androidx.media3.session.MediaLibraryService" /><action android:name="androidx.media3.session.MediaSessionService" /><action android:name="android.media.browse.MediaBrowserService" /></intent-filter></service>
+        <service android:name=".ShuffleTile" android:exported="true" android:icon="@drawable/ic_mono" android:label="@string/tile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"><intent-filter><action android:name="android.service.quicksettings.action.QS_TILE" /></intent-filter></service>
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.files" android:exported="false" android:grantUriPermissions="true"><meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/share" /></provider>
+        <receiver android:name=".Capsule" android:exported="true"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED" /><action android:name="android.intent.action.MY_PACKAGE_REPLACED" /></intent-filter></receiver>
+        <receiver android:name=".WidgetButtons" android:exported="false" />
+        <receiver android:name=".BigWidget" android:exported="true" android:label="@string/w_big"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_big" /></receiver>
+        <receiver android:name=".BarWidget" android:exported="true" android:label="@string/w_bar"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_bar" /></receiver>
+        <receiver android:name=".CoverWidget" android:exported="true" android:label="@string/w_cover"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_cover" /></receiver>
+        <receiver android:name=".HeatWidget" android:exported="true" android:label="@string/w_heat"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/w_heat" /></receiver>
+    </application>
+</manifest>

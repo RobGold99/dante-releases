@@ -1,0 +1,90 @@
+title: Settings
+tall: 1
+h: 1176
+---
+<div style="position: relative; padding: 44px 0 28px; display: flex; flex-direction: column; gap: 8px">
+<header style="min-height: 50px; margin-bottom: 8px; display: flex; align-items: center; gap: 14px; padding: 0 16px"><button aria-label="Back" onClick="{{goBack}}" style="[[IB]]; border-radius: 50%; background: var(--s2)">[[i:back]]</button><h1 class="h1" style="font-size: {{hsize}}">{{heading}}</h1></header>
+<sc-if value="{{isAbout}}" hint-placeholder-val="{{ false }}"><div style="padding: 6px 0 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px"><div class="s1" style="width: 148px; height: 148px; background: var(--pc); display: grid; place-items: center">[[logo:88]]</div><span class="h1" style="margin-top: 4px; font-size: 30px">Dante</span><span style="font-size: 15px; color: var(--mu)">{{verT}}</span><span style="font-size: 15px; font-weight: 600">Made by Roba with 😀</span></div></sc-if>
+<sc-if value="{{isRoot}}" hint-placeholder-val="{{ true }}">
+<label style="margin: 0 16px; height: 60px; padding: 0 20px; border-radius: 30px; background: var(--s2); display: flex; align-items: center; gap: 14px">[[i:search:24]]<input class="dq" type="text" value="{{q}}" onChange="{{type}}" placeholder="Find a setting" aria-label="Find a setting" style="flex: 1; min-width: 0; height: 48px; border: 0; outline: 0; background: none; color: inherit; font: inherit; font-size: 17px"></label>
+</sc-if>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="3"><section style="flex: none"><h2 class="h3">{{ g.t }}</h2><div class="gr">
+[[ROWS]]</div></section></sc-for>
+<sc-if value="{{none}}" hint-placeholder-val="{{ false }}"><p style="margin: 16px 24px; color: var(--mu)">No setting matches that. Try a shorter word.</p></sc-if>
+</div>
+===
+  constructor(props) { super(props); this.state = { v: {}, q: '' }; }
+  cur(n, d) { return DB.opt(n, d); }
+  put(n, x) { if (WAIT[n]) return WAIT[n](x, this).then(ok => { if (ok) this.props.setStore(n, x); }); this.props.setStore(n, x); }
+  row(r, k) {
+    let [ty, n, s, d, min, max, unit] = r; const v = n === 'Stop playing after' ? Math.max(0, Math.ceil((DB.p.timer - Date.now()) / 6e4)) : this.cur(n, d), A = ACT[n], o = { n, s: A && ty === 'v' ? A.s ? A.s() : s : s, op: 1, isT: ty === 't', isV: ty === 'v', isS: ty === 's', isC: ty === 'c', icon: null };
+    if (ty === 't') Object.assign(o, { on: !!v, flip: () => this.put(n, v ? 0 : 1) });
+    if (ty === 's') Object.assign(o, { v, min, max, s: (min < 0 && v > 0 ? '+' : '') + (v === 0 && s ? s : (unit === '×' ? (v / 100).toFixed(2) + '×' : v + ' ' + unit)), set: e => this.put(n, +e.target.value), f: (v - min) / (max - min) });
+    if (ty === 'c') Object.assign(o, { opts: this.seg(s, v, x => this.put(n, x), k) });
+    if (ty === 'v') { o.open = d ? this.nav(d[0], d[1]) : A ? () => A.go(this) : () => {}; o.icon = min || null; o.pl = min ? '14px' : '20px'; const ti = (this.tn = (this.tn || 0) + 1) % 5; o.ibg = 'var(--k' + (ti + 1) + ')'; o.ifg = 'var(--j' + (ti + 1) + ')'; o.ibr = ['23px', '15px', '23px 23px 23px 8px', '15px', '8px 23px 23px 23px'][ti]; }
+    return o;
+  }
+  PG = {
+    playback: ['Playback', [
+      ['Between songs', [['s', 'Crossfade', 'Off', 0, 0, 12, 's'], ['t', 'DJ blend', 'Mixes songs beat on beat, like a DJ', 0], ['c', 'Blend length', ['Short', 'Normal', 'Long'], 'Normal'], ['v', 'Party', ''], ['t', 'Keep albums uncrossed', 'No crossfade inside one album', 1], ['t', 'Fade on play and pause', 'Soft start and stop', 1], ['t', 'Skip silence', 'Trims quiet starts and endings', 0]]],
+      ['Loudness and speed', [['c', 'Volume levelling (ReplayGain)', ['Off', 'Song', 'Album', 'Auto'], 'Auto'], ['s', 'Pre-amp without tags', '0 dB', 0, -12, 12, 'dB'], ['s', 'Playback speed', '', 100, 50, 200, '×'], ['t', 'Keep pitch when speed changes', 'Voices stay natural', 1]]],
+      ['Queue', [['v', 'When you tap a song', 'Play it and queue the rest of the list'], ['t', 'Smart shuffle', 'Spreads out artists and recent plays', 1], ['t', 'Remember the queue', 'Pick up where you left off', 1], ['t', 'Resume long tracks', 'For files over 20 minutes', 1]]],
+      ['Interruptions', [['t', 'Pause when headphones unplug', 'Wired and Bluetooth', 1], ['t', 'Resume when they reconnect', 'Within 10 minutes', 0], ['t', 'Lower volume for notifications', 'Instead of pausing', 1], ['t', 'Resume after calls', 'Continues once you hang up', 1], ['t', 'Stop when the app is swiped away', 'Otherwise music keeps playing', 0]]]]],
+    output: ['Audio output', [
+      ['Sound', [['v', 'Equalizer and effects', '', ['eq']], ['v', 'Headphone correction', ''], ['t', 'Limiter', 'Prevents clipping from boosts', 1], ['t', 'Mono audio', 'Both channels in each ear', 0], ['t', 'Dither', 'Cleaner quiet passages with effects on', 1]]],
+      ['Devices', [['v', 'Sound profiles', ''], ['v', 'Bluetooth codec', 'Opens Android settings'], ['s', 'Bluetooth delay', '0 ms', 0, -500, 500, 'ms'], ['s', 'Volume limit on headphones', '', 100, 40, 100, '%'], ['v', 'Sample rate', '']]]]],
+    library: ['Library and scanning', [
+      ['Folders', [['v', 'Music folders', '5 folders on phone and SD card'], ['v', 'Hidden folders', 'WhatsApp Audio, Ringtones'], ['t', 'Scan for new music', 'Runs when files change', 1], ['v', 'Rescan now', 'Last scan today, 09:41'], ['s', 'Ignore clips shorter than', 'Keep all', 30, 0, 120, 's']]],
+      ['Sorting and grouping', [['c', 'Group albums by', ['Album artist', 'Artist', 'Folder'], 'Album artist'], ['v', 'Split several artists at', 'Semicolon, slash, “feat.”'], ['t', 'Ignore “The” when sorting', 'Also “A” and “An”', 1], ['t', 'Show guest artists', 'Lists people who appear on one song', 0], ['v', 'Home shortcuts', ''], ['v', 'Arrange the Library', '']]],
+      ['Nine circles', [['t', 'Sort my library by heat', 'Tempo and loudness, worked out on phone', 1], ['v', 'Analyse new songs', 'Only while charging']]],
+      ['Clean up', [['v', 'Library health', ''], ['v', 'Find duplicates', 'Compares sound, not file names'], ['v', 'Missing files', 'Songs in playlists that were moved'] , ['v', 'Hidden songs', '']]]]],
+    lyrics: ['Lyrics, names and covers', [
+      ['Lyrics', [['t', 'Show synced lyrics', 'Scrolls with the song', 1], ['v', 'Look for lyrics in', 'Song tags, then .lrc files'], ['s', 'Lyrics text size', '', 31, 20, 44, 'pt'], ['t', 'Keep the screen on', 'While lyrics are open', 1], ['t', 'Tap a line to jump there', 'Moves the song to that line', 1]]],
+      ['Names and covers', [['t', 'Read the artist from the title', 'For songs named “Riptide - Vance Joy”', 1], ['c', 'Names in titles', ['Auto', 'Song – Artist', 'Artist – Song'], 'Auto'], ['t', 'Write changes to the file', 'Details, covers and lyrics show in other players too', 1], ['v', 'Save artist names to the files', '']]],
+      ['Online', [['c', 'Use the internet', ['Off', 'Wi-Fi', 'Wi-Fi + data'], 'Off'], ['t', 'Complete my songs', 'Fills in the whole library by itself', 0], ['t', 'Missing covers', 'Pictures for songs without one', 1], ['t', 'Missing details', 'Artist, album, year, track and genre', 1], ['t', 'Missing lyrics', 'Timed line by line when possible', 1], ['t', 'Artist photos', 'Real faces in Artists, from Deezer', 1], ['v', 'Recognise by listening', ''], ['v', 'What was completed', ''], ['v', 'Look again', '']]]]],
+    controls: ['Headset and gestures', [
+      ['Headset button', [['v', 'One press', ''], ['v', 'Two presses', ''], ['v', 'Three presses', '']]],
+      ['S Pen', [['v', 'S Pen button', '']]],
+      ['On the player', [['t', 'Swipe the cover to change song', 'Left for next, right for previous', 1], ['t', 'Swipe down to close', 'Back to the last screen', 1], ['t', 'Double-tap a side to skip 10 s', 'Left goes back, right goes ahead', 1], ['t', 'Swipe up for the queue', 'From anywhere on the player', 1], ['v', 'Press and hold the cover', 'Song details and actions'], ['t', 'Vibrate on touch', 'Light tick on buttons and sliders', 1]]],
+      ['Lists and tabs', [['t', 'One-hand mode', 'Pull the bottom buttons down to bring the top to your thumb', 1], ['t', 'Swipe the mini player', 'Sideways changes song, up opens it', 1], ['t', 'Slide along the tab bar', 'Switch screens without lifting', 1], ['t', 'Swipe between library sections', 'Songs, albums, artists and more', 1], ['t', 'Swipe songs in the queue', 'Right plays next, left removes', 1], ['t', 'Pull down to rescan', 'At the top of the library', 1], ['v', 'Gesture guide', 'See every gesture move', ['gestures']]]],
+      ['Hands-free', [['t', 'Shake to skip', 'While music plays', 0], ['v', 'Previous button', '']]]]],
+    notify: ['Widgets and tile', [
+      ['On your phone', [['v', 'Add a widget', 'Now playing, bar, cover and nine circles', ['widgets']], ['c', 'Widget background', ['Art gradient', 'Theme', 'Clear'], 'Art gradient'], ['s', 'Widget opacity', '', 100, 0, 100, '%'], ['v', 'Quick Settings tile', 'Shuffle everything'], ['v', 'Notifications', '']]]]],
+    phone: ['Lock screen, stand and car', [
+      ['Lock screen', [['t', 'Lock screen player', 'Big cover and controls over the lock screen', 0], ['t', 'Close button in the notification', 'A small ✕ that ends the music and Dante', 1]]],
+      ['On the desk', [['t', 'Stand mode', 'Turn the phone sideways while it charges and Dante is open', 1], ['t', 'Dim the stand at night', 'From 22:00 to 06:00', 1], ['v', 'Try the stand', '']]],
+      ['In the car', [['v', 'Start with the car', ''], ['v', 'Android Auto', '']]]]],
+    timer: ['Sleep timer and battery', [
+      ['Sleep timer', [['s', 'Stop playing after', 'Off', 0, 0, 120, 'min'], ['t', 'Finish the last song', 'Never cuts off mid-song', 1], ['s', 'Fade out over', 'No fade', 20, 0, 60, 's'], ['t', 'Shake to add 10 minutes', 'While the timer runs', 1]]],
+      ['Battery and storage', [['v', 'Background playback', 'Unrestricted, recommended'], ['t', 'Still gradients in battery saver', 'Stops the slow drift', 1], ['v', 'Cover art cache', '212 MB, tap to clear'], ['s', 'Cache limit', '', 500, 100, 2000, 'MB']]]]],
+    backup: ['Backup and import', [
+      ['Backup', [['v', 'Back up now', 'Playlists, likes, play counts, settings'], ['c', 'Automatic backup', ['Off', 'Weekly', 'Monthly'], 'Weekly'], ['v', 'Save backups to', 'Documents/Dante'], ['v', 'Restore a backup', 'Choose a .dante file']]],
+      ['Playlists', [['v', 'Import playlists', '.m3u, .m3u8 and .pls'], ['v', 'Export playlists', 'As .m3u8 files']]],
+      ['Start over', [['v', 'Reset settings', 'Keeps your music and playlists'], ['v', 'Rebuild the library', 'Scans every folder again']]]]],
+    privacy: ['Privacy and permissions', [
+      ['Lock', [['t', 'Lock Dante', 'Opens with your fingerprint, face or PIN', 0], ['t', 'Song names on the lock screen', 'Also while Dante is locked', 0]]],
+      ['Permissions', [['v', 'Music and audio', 'Allowed, needed to find your songs'], ['v', 'Notifications', 'Allowed, for playback controls']]],
+      ['Privacy', [['v', 'Internet use', ''], ['t', 'Keep listening history', 'Stored on this phone only', 1], ['t', 'Monthly Wrapped', 'Shows your month when it ends', 1], ['t', 'Private session', 'Nothing is counted until you turn it off', 0], ['v', 'Clear history', 'Plays, skips and recent searches']]]]],
+    about: ['About Dante', [
+      ['App', [['v', 'Version', '[VERSION NUMBER]'], ['v', 'What’s new', 'Changes in this version'], ['v', 'Supported formats', 'FLAC, ALAC, WAV, DSD, MP3, AAC, Opus'], ['t', 'Reduce motion', 'Stops drifting colours and slides', 0]]],
+      ['Help', [['v', 'Replay the intro', 'Splash and welcome screens', ['splash']], ['v', 'Help and tips', 'Common questions'], ['v', 'Report a problem', 'You choose what is sent'], ['v', 'Open-source licences', 'Libraries Dante uses']]]]]
+  };
+  renderVals() {
+    const k = this.tok('home'), pg = this.props.page || 'root', q = this.state.q, z = q.trim().toLowerCase(), P = this.P;
+    const out = { ...k, ...this.dock('', k), q, hsize: pg !== 'root' && this.PG[pg][0].length > 18 ? '24px' : '30px', type: e => this.setState({ q: e.target.value }), isRoot: pg === 'root', isAbout: pg === 'about', none: false, pUp: P.down1, verT: DB.dev.version ? 'Version ' + DB.dev.version : 'Preview' };
+    if (pg !== 'root') { const d = this.PG[pg]; return { ...out, heading: d[0], groups: d[1].map(g => ({ t: g[0], rows: g[1].map(r => this.row(r, k)) })) }; }
+    const v = (n, s1, to, d) => this.row(['v', n, s1, to[0] === 'appearance' ? ['appearance'] : ['settings', to], d], k), LOOK = { dark: 'Dark', light: 'Light', amoled: 'AMOLED', plain: 'Plain light', plaindark: 'Plain dark', system: 'System', inferno: 'Inferno', purgatorio: 'Purgatorio', paradiso: 'Paradiso', material: 'Moss', lilac: 'Lilac', slate: 'Slate', cobalt: 'Cobalt', pop: 'Pop' };
+    if (z) {
+      /* every word has to be somewhere: in the name, the line below it, the heading or the page it is on, in English or in the chosen language */
+      const W = z.split(/\s+/), low = L => L.filter(Boolean).map(x => x + ' ' + T(x)).join(' ').toLowerCase(), hit = (L, n) => { const t = low(L); return W.every(w => t.includes(w)) ? W.every(w => low([n]).includes(w)) ? 2 : 1 : 0; }; this.tn = 0;
+      const more = [['Appearance', 'Theme, font, corners, gradient, colours from the cover', 'theme look dark light black white grey gray plain neutral amoled system inferno purgatorio paradiso material colour color accent font player style vinyl seek bar', ['appearance'], P.palette], ['Equalizer', 'Bass, bands and presets for each output', 'eq equaliser sound bass treble preset', ['eq'], P.eq], ['Listening', 'Your week, top songs and your heat', 'stats history wrapped', ['stats'], P.chart], ['Gesture guide', 'All swipes and taps, moving', 'swipe tap', ['gestures'], P.phones], ['App icon', '', 'launcher colour color', 0, P.iconp], ['Language', '', 'english amharic አማርኛ translation', 0, P.lang]].filter(r => hit([r[0], r[1], r[2]], r[0])).map(r => this.row(['v', r[0], r[1], r[3], r[4]], k));
+      const groups = [...(more.length ? [{ t: 'Pages', rows: more, w: 2 }] : []), ...Object.values(this.PG).map(d => { const R = d[1].flatMap(g => g[1].map(r => [hit([r[1], typeof r[2] === 'string' ? r[2] : r[2].join(' '), g[0], d[0]], r[1]), r])).filter(x => x[0]).sort((a, b) => b[0] - a[0]); return { t: d[0], w: R.length ? R[0][0] : 0, rows: R.map(x => this.row(x[1], k)) }; }).filter(g => g.rows.length)].sort((a, b) => b.w - a.w);
+      return { ...out, heading: 'Settings', groups, none: !groups.length };
+    }
+    this.tn = 0;
+    return { ...out, heading: 'Settings', groups: [
+      { t: 'Look', rows: [v('Appearance', LOOK[this.props.theme ?? 'dark'] + ', ' + ((this.props.theme || '').startsWith('plain') ? 'no tint' : k.master ? 'colours from the cover' : 'fixed colours'), ['appearance'], P.palette), v('Lyrics, names and covers', 'Synced lyrics, artist names, editing', 'lyrics', P.lyrics), v('Widgets and tile', 'Home screen, Quick Settings', 'notify', P.bell), this.row(['v', 'App icon', '', 0, P.iconp], k), this.row(['v', 'Language', '', 0, P.lang], k)] },
+      { t: 'Listening', rows: [v('Playback', 'Crossfade, ReplayGain, speed', 'playback', P.playc), v('Audio output', 'Effects, volume limit, profiles', 'output', P.eq), v('Headset and gestures', 'Swipes, taps, shake', 'controls', P.phones), v('Lock screen, stand and car', 'Big controls, desk clock, Android Auto', 'phone', P.phonel), v('Sleep timer and battery', DB.p.timer > Date.now() ? 'Stops in ' + Math.ceil((DB.p.timer - Date.now()) / 6e4) + ' min' : 'Timer is off', 'timer', P.moon)] },
+      { t: 'Your music', rows: [this.row(['v', 'Listening', 'Your week, top songs and your heat', ['stats'], P.chart], k), v('Library and scanning', ACT['Music folders'].s(), 'library', P.folder), v('Backup and import', 'Playlists, likes and settings', 'backup', P.backup)] },
+      { t: 'App', rows: [v('Privacy and permissions', DB.net() ? 'Online for lyrics, covers and details' : 'Working offline', 'privacy', P.shield), v('About Dante', 'Version, formats, help', 'about', P.info)] }] };
+  }

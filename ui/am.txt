@@ -1,0 +1,1145 @@
+Play|አጫውት
+Shuffle|ቀላቅል
+Add to playlist|ወደ ዝርዝር ጨምር
+Find what is missing|የጎደለውን ፈልግ
+Albums|አልበሞች
+Back|ተመለስ
+More options|ተጨማሪ አማራጮች
+Undo|መልስ
+Appearance|ገጽታ
+Colour|ቀለም
+Colours from the cover|ቀለሞች ከሽፋኑ
+Accent colour|ዋና ቀለም
+Close|ዝጋ
+Lyric card|የግጥም ካርድ
+Share|አጋራ
+Open now playing|የሚጫወተውን ክፈት
+Next song|ቀጣይ ዘፈን
+Main|ዋና
+Change cover|ሽፋኑን ቀይር
+Dante read the artist from the title. Wrong way round?|ዳንቴ አርቲስቱን ከርዕሱ አንብቧል። ተገላብጧል?
+Swap|አገላብጥ
+Write changes to the file|ለውጦችን በፋይሉ ላይ ጻፍ
+Sound|ድምፅ
+Equalizer|ኢኳላይዘር
+Presets|ዝግጁ ቅንብሮች
+Headphone correction|የጆሮ ማዳመጫ ማስተካከያ
+This sound loads when it connects|ሲገናኝ ይህ ድምፅ ይጀምራል
+Gestures|የጣት እንቅስቃሴዎች
+Library health|የሙዚቃ ስብስብ ሁኔታ
+What could be better|ሊሻሻል የሚችለው
+Journey|ጉዞ
+Turn it around|ገልብጠው
+Start|መነሻ
+End|መድረሻ
+Length|ርዝመት
+Where it starts|የሚጀምርበት
+Where it ends|የሚያልቅበት
+How long it lasts|የሚቆይበት ጊዜ
+Other songs|ሌሎች ዘፈኖች
+Save as a playlist|እንደ ዝርዝር አስቀምጥ
+The way there|መንገዱ
+Library|ስብስብ
+Settings|ቅንብሮች
+Sound quality|የድምፅ ጥራት
+Song options|የዘፈን አማራጮች
+Practise a part|አንድ ክፍል ተለማመድ
+Half a second earlier|ግማሽ ሰከንድ ቀደም
+Half a second later|ግማሽ ሰከንድ ዘግየት
+Speed|ፍጥነት
+Or pick lines|ወይም ስንኞችን ምረጥ
+Close lyrics|ግጥሙን ዝጋ
+Paste lyrics|ግጥም ለጥፍ
+Open a file|ፋይል ክፈት
+Sync to the song|ከዘፈኑ ጋር አስማማ
+Lyrics options|የግጥም አማራጮች
+About Dante|ስለ ዳንቴ
+Shortcuts|አቋራጮች
+Mixes for you|ለእርስዎ የተቀናበሩ
+Listening|የማዳመጥ ታሪክ
+This week|በዚህ ሳምንት
+Recently added|በቅርብ የተጨመሩ
+Show all|ሁሉንም አሳይ
+Artists|አርቲስቶች
+Shuffle these|እነዚህን ቀላቅል
+Now playing|አሁን እየተጫወተ
+Queue|ተራ
+Lyrics|ግጥም
+Stop choosing|መምረጥ አቁም
+Tap to see what is new|አዲሱን ለማየት ይንኩ
+Next up|ቀጣይ
+Next|ቀጣይ
+Remove|አስወግድ
+Remove from queue|ከተራ አስወግድ
+Drag to reorder|ለመደርደር ይጎትቱ
+Search|ፍለጋ
+Songs, artists, a line of lyrics|ዘፈን፣ አርቲስት፣ የግጥም ስንኝ
+Search your library|ስብስብዎን ይፈልጉ
+In the lyrics|በግጥሞች ውስጥ
+Genres|ዘውጎች
+Dante|ዳንቴ
+Find a setting|ቅንብር ፈልግ
+No setting matches that. Try a shorter word.|የሚመሳሰል ቅንብር የለም። አጠር ያለ ቃል ይሞክሩ።
+Wrapped|የወሩ ማጠቃለያ
+Your heat|የእርስዎ ሙቀት
+Play it|አጫውተው
+Top songs|ብዙ የሰሟቸው ዘፈኖች
+Top artists|ብዙ የሰሟቸው አርቲስቶች
+Arrange the Library|ስብስቡን አደራጅ
+Drag to change the order. The star opens first, the eye hides.|ቅደም ተከተሉን ለመቀየር ይጎትቱ። ኮከቡ መጀመሪያ የሚከፈተውን ይመርጣል፣ ዓይኑ ይደብቃል።
+Open this first|ይህን መጀመሪያ ክፈት
+Show or hide|አሳይ ወይም ደብቅ
+Back to normal|ወደ ነበረበት መልስ
+Save|አስቀምጥ
+Skip|ዝለል
+Your music, on your phone|ሙዚቃዎ፣ በስልክዎ
+Dante plays the files you already own. No account, no streaming, no internet needed.|ዳንቴ በስልክዎ ያሉትን ፋይሎች ያጫውታል። መለያ፣ ስርጭትም ሆነ ኢንተርኔት አያስፈልግም።
+Let Dante find your songs|ዳንቴ ዘፈኖችዎን ያግኝ
+Android will ask you to confirm each one.|አንድሮይድ እያንዳንዱን እንዲያረጋግጡ ይጠይቅዎታል።
+Pick your look|ገጽታ ይምረጡ
+You can change this later in Appearance.|ይህን በኋላ በ“ገጽታ” ውስጥ መቀየር ይችላሉ።
+Let Dante help|ዳንቴ ያግዝዎ
+Turn on what you like, or skip. Everything is in Settings later.|የሚወዱትን ያብሩ፣ ወይም ይዝለሉ። ሁሉም በኋላ በቅንብሮች ውስጥ ይገኛል።
+Restore a backup|መጠባበቂያ መልስ
+Widgets|ዊጀቶች
+Add|ጨምር
+Nine circles|ዘጠኙ ክበቦች
+Previous song|ያለፈው ዘፈን
+Paste|ለጥፍ
+One line for each sung line. A blank line between verses is fine.|ለእያንዳንዱ የሚዘፈን ስንኝ አንድ መስመር። በአንጓዎች መካከል ባዶ መስመር ይቻላል።
+Music folders|የሙዚቃ አቃፊዎች
+Songs in unticked folders stay out of Dante|ያልተመረጡ አቃፊዎች ዘፈኖች በዳንቴ ውስጥ አይታዩም
+Not scanned yet|ገና አልተቃኘም
+Allowed|ተፈቅዷል
+Not allowed|አልተፈቀደም
+Backup restored|መጠባበቂያው ተመልሷል
+That file is not a Dante backup|ይህ ፋይል የዳንቴ መጠባበቂያ አይደለም
+Back up now|አሁን መጠባበቂያ አስቀምጥ
+Saved in Documents/Dante|በ Documents/Dante ተቀምጧል
+Could not save the backup|መጠባበቂያውን ማስቀመጥ አልተቻለም
+Not a Dante file|የዳንቴ ፋይል አይደለም
+Choose the Dante .apk file you downloaded.|ያወረዱትን የዳንቴ .apk ፋይል ይምረጡ።
+Update|አዘምን
+Install|ጫን
+Liked|የተወደዱ
+History|ታሪክ
+Folders|አቃፊዎች
+Playlists|ዝርዝሮች
+Songs|ዘፈኖች
+Sleep timer|የእንቅልፍ ሰዓት
+Edit look|ገጽታ ቀይር
+Home shortcuts|የመነሻ አቋራጮች
+Your headphones|የጆሮ ማዳመጫዎ
+Evens out their sound. Off on the phone speaker.|ድምፃቸውን ያስተካክላል። በስልኩ ድምፅ ማጉያ ላይ አይሠራም።
+In use|በሥራ ላይ
+No correction|ያለ ማስተካከያ
+No match|አልተገኘም
+Report a problem|ችግር አሳውቅ
+Say what went wrong. Your mail app opens with this and the lines below; nothing is sent until you press Send there.|ምን እንደተበላሸ ይግለጹ። የኢሜይል መተግበሪያዎ ከታች ካሉት መስመሮች ጋር ይከፈታል፤ እዚያ “ላክ” እስኪጫኑ ድረስ ምንም አይላክም።
+No recent errors.|የቅርብ ጊዜ ስህተት የለም።
+No song names are in it.|የዘፈን ስሞች አይካተቱም።
+What went wrong?|ምን ተበላሸ?
+Open the email|ኢሜይሉን ክፈት
+Copy it instead|በምትኩ ቅዳው
+Copied|ተቀድቷል
+You can keep listening. Android asks you to confirm at the end.|ማዳመጥ መቀጠል ይችላሉ። በመጨረሻ አንድሮይድ እንዲያረጋግጡ ይጠይቃል።
+Hide this|ይህን ደብቅ
+The update did not arrive|ዝማኔው አልደረሰም
+The connection may have dropped. Your Dante is unchanged.|ግንኙነቱ ተቋርጦ ሊሆን ይችላል። ዳንቴዎ አልተቀየረም።
+Try again|እንደገና ሞክር
+Update now|አሁን አዘምን
+Songs, playlists and settings stay|ዘፈኖች፣ ዝርዝሮችና ቅንብሮች ይቆያሉ
+Later|በኋላ
+Skip this version|ይህን ስሪት ዝለል
+Skipped. The next version will show up again|ተዘሏል። ቀጣዩ ስሪት ሲወጣ ይታያል
+Lock Dante|ዳንቴን ቆልፍ
+Set a screen lock first|መጀመሪያ የስክሪን መቆለፊያ ያዘጋጁ
+Dante uses the fingerprint, face or PIN of your phone, and this phone has none yet.|ዳንቴ የስልክዎን የጣት አሻራ፣ ፊት ወይም ፒን ይጠቀማል፤ ይህ ስልክ ገና የለውም።
+Open Android settings|የአንድሮይድ ቅንብሮችን ክፈት
+Cancel|ይቅር
+Nothing was changed|ምንም አልተቀየረም
+Lock screen player|የመቆለፊያ ስክሪን ማጫወቻ
+One permission first|መጀመሪያ አንድ ፈቃድ
+To appear over the lock screen, Android wants you to allow “Appear on top” for Dante. The next page has the switch; come back with Back.|በመቆለፊያ ስክሪን ላይ ለመታየት አንድሮይድ ለዳንቴ “Appear on top” እንዲፈቅዱ ይፈልጋል። ማብሪያው በቀጣዩ ገጽ ላይ ነው፤ ከዚያ ይመለሱ።
+Open the page|ገጹን ክፈት
+Not now|አሁን አይደለም
+Lime|ሎሚ
+Blue|ሰማያዊ
+Coral|ኮራል
+Violet|ሐምራዊ
+Mint|ሚንት
+Night|ሌሊት
+Start with the car|ከመኪናው ጋር ጀምር
+Music starts when one of these connects|ከእነዚህ አንዱ ሲገናኝ ሙዚቃ ይጀምራል
+Looking for paired devices|የተጣመሩ መሣሪያዎችን በመፈለግ ላይ
+Allow nearby devices|በአቅራቢያ ያሉ መሣሪያዎችን ፍቀድ
+Android asks before Dante may see them|ዳንቴ ከማየቱ በፊት አንድሮይድ ይጠይቃል
+Bluetooth is off|ብሉቱዝ ጠፍቷል
+Nothing is paired yet|ገና የተጣመረ የለም
+Open Bluetooth settings|የብሉቱዝ ቅንብሮችን ክፈት
+Language|ቋንቋ · Language
+English unless you choose otherwise|ሌላ ካልመረጡ እንግሊዝኛ ነው
+App icon|የመተግበሪያ አዶ
+It changes when you leave Dante|ከዳንቴ ሲወጡ ይቀየራል
+Check for update|ዝማኔ ፈልግ
+Checking|በመፈለግ ላይ
+Made by Roba with 😀|በሮባ የተሠራ፣ ከ😀 ጋር
+Delete this song?|ይህ ዘፈን ይሰረዝ?
+Looking|በመፈለግ ላይ
+No connection. Try again later|ግንኙነት የለም። ቆይተው ይሞክሩ
+You have the newest version|አዲሱ ስሪት አለዎት
+No releases are out yet|ገና የወጣ ስሪት የለም
+Off. Pick your car or a speaker|ጠፍቷል። መኪናዎን ወይም ድምፅ ማጉያ ይምረጡ
+Android Auto|አንድሮይድ አውቶ
+Your music on the car’s screen|ሙዚቃዎ በመኪናው ስክሪን ላይ
+Dante shows For you, Playlists, Albums and Artists in Android Auto, and answers to “play” with a song or an artist.|ዳንቴ በአንድሮይድ አውቶ ውስጥ ለእርስዎ፣ ዝርዝሮች፣ አልበሞችና አርቲስቶችን ያሳያል፤ “play” ብለው የዘፈን ወይም የአርቲስት ስም ሲናገሩ ይመልሳል።
+Android Auto hides apps that did not come from Google Play until you allow them once: open Android Auto settings on the phone, tap Version ten times, open the menu, choose Developer settings and turn on Unknown sources. Then add Dante under Customise launcher.|አንድሮይድ አውቶ ከ Google Play ያልመጡ መተግበሪያዎችን አንድ ጊዜ እስኪፈቅዱ ይደብቃል፦ በስልኩ የ Android Auto ቅንብሮችን ይክፈቱ፣ Version ን አሥር ጊዜ ይንኩ፣ ምናሌውን ይክፈቱ፣ Developer settings ን መርጠው Unknown sources ን ያብሩ። ከዚያ በ Customise launcher ዳንቴን ይጨምሩ።
+Try the stand|መቆሚያውን ሞክር
+Opens it now, without a charger|ያለ ቻርጀር አሁን ይከፍተዋል
+Every song has a cover|ሁሉም ዘፈኖች ሽፋን አላቸው
+Missing covers, names, lyrics and doubles|የጎደሉ ሽፋኖች፣ ስሞች፣ ግጥሞችና ድግግሞሾች
+One press|አንድ ጊዜ መጫን
+Two presses|ሁለት ጊዜ መጫን
+Three presses|ሦስት ጊዜ መጫን
+Play or pause|አጫውት ወይም አቁም
+Skip ahead 10 seconds|10 ሰከንድ ወደፊት
+Skip back 10 seconds|10 ሰከንድ ወደኋላ
+Nothing|ምንም
+Up to six, in the order you tick them|እስከ ስድስት፣ በመረጡት ቅደም ተከተል
+Keep at least one|ቢያንስ አንድ ያስቀሩ
+Six fit on Home. Untick one first|በመነሻ ላይ ስድስት ይበቃል። መጀመሪያ አንዱን ያንሱ
+Hidden songs|የተደበቁ ዘፈኖች
+None. Hold a song to hide it|የለም። ለመደበቅ በዘፈኑ ያለውን ⋮ ይንኩ
+Nothing is hidden|የተደበቀ የለም
+Tap one to bring it back|ለመመለስ ይንኩ
+Save artist names to the files|የአርቲስት ስሞችን በፋይሎቹ ላይ አስቀምጥ
+Every song already has its artist|ሁሉም ዘፈኖች አርቲስት አላቸው
+Nothing to save|የሚቀመጥ የለም
+Write them|ጻፍ
+Writing names|ስሞችን በመጻፍ ላይ
+Internet use|የኢንተርኔት አጠቃቀም
+Use the internet|ኢንተርኔት ተጠቀም
+Off|ጠፍቷል
+Off. Dante stays offline|ጠፍቷል። ዳንቴ ከኢንተርኔት ውጭ ነው
+Dante is offline until you choose Wi-Fi or mobile data in Lyrics, names and covers.|በ“ግጥም፣ ስሞችና ሽፋኖች” ውስጥ Wi-Fi ወይም የሞባይል ዳታ እስኪመርጡ ድረስ ዳንቴ ከኢንተርኔት ውጭ ነው።
+Then it sends a song’s title and artist to LRCLIB for lyrics and to MusicBrainz, Deezer and iTunes for details and covers, or a short sound fingerprint to AcoustID if you added a key. Your music files, listening history and playlists are never sent.|ከዚያ የዘፈኑን ርዕስና አርቲስት ለግጥም ወደ LRCLIB፣ ለዝርዝርና ሽፋን ወደ MusicBrainz፣ Deezer እና iTunes ይልካል፤ ቁልፍ ካስገቡ ደግሞ አጭር የድምፅ አሻራ ወደ AcoustID። የሙዚቃ ፋይሎችዎ፣ የማዳመጥ ታሪክዎና ዝርዝሮችዎ ፈጽሞ አይላኩም።
+Artist photos come from Deezer; it is sent the artist’s name.|የአርቲስት ፎቶዎች ከ Deezer ይመጣሉ፤ የአርቲስቱ ስም ብቻ ይላካል።
+Looking for a new version of Dante has its own switch in About Dante. It reads one public page on GitHub and sends nothing about you.|አዲስ የዳንቴ ስሪት መፈለግ በ“ስለ ዳንቴ” ውስጥ የራሱ ማብሪያ አለው። በ GitHub ላይ አንድ ይፋዊ ገጽ ያነባል፤ ስለ እርስዎ ምንም አይልክም።
+Timing lyrics, mixes, heat and statistics are all worked out on this phone.|የግጥም ማስማማት፣ ቅንብሮች፣ ሙቀትና ስታቲስቲክስ ሁሉም በዚህ ስልክ ላይ ይሠራሉ።
+Recognise by listening|በማዳመጥ ለይ
+Needs a free AcoustID key|ነፃ የ AcoustID ቁልፍ ያስፈልገዋል
+What was completed|የተሟላው
+Nothing yet|ገና ምንም
+Nothing was changed yet|ገና ምንም አልተቀየረም
+Title|ርዕስ
+Artist|አርቲስት
+Album|አልበም
+Album artist|የአልበም አርቲስት
+Year|ዓመት
+Genre|ዘውግ
+Track|ተራ ቁጥር
+Newest first. Tap a song to check it|አዲሱ መጀመሪያ። ለማየት ዘፈኑን ይንኩ
+Cover|ሽፋን
+Undo for this song|ለዚህ ዘፈን መልስ
+Put back as it was|ወደ ነበረበት ተመልሷል
+Edit details|ዝርዝር አስተካክል
+Look again|እንደገና ፈልግ
+For songs that were not found|ላልተገኙ ዘፈኖች
+Turn on Complete my songs first|መጀመሪያ “ዘፈኖቼን አሟላ” ያብሩ
+Turn on the internet first|መጀመሪያ ኢንተርኔት ያብሩ
+Looking again|እንደገና በመፈለግ ላይ
+Opens an email you can read before sending|ከመላክዎ በፊት የሚያነቡት ኢሜይል ይከፍታል
+When you tap a song|ዘፈን ሲነኩ
+Play it and queue the rest of the list|አጫውተውና የቀረውን ተራ አስይዝ
+Play only that song|ያንን ዘፈን ብቻ አጫውት
+Play it next|ቀጥሎ አጫውተው
+Sample rate|የናሙና ፍጥነት
+Equalizer and effects|ኢኳላይዘርና ተጽዕኖዎች
+Sound profiles|የድምፅ መገለጫዎች
+Phone speaker, wired, Bluetooth, USB|የስልክ ድምፅ ማጉያ፣ ገመድ፣ ብሉቱዝ፣ USB
+Bluetooth codec|የብሉቱዝ ኮዴክ
+Hidden folders|የተደበቁ አቃፊዎች
+None|የለም
+Rescan now|አሁን እንደገና ቃኝ
+Scanning|በመቃኘት ላይ
+Allow music access first|መጀመሪያ የሙዚቃ ፈቃድ ይስጡ
+Up to date. No new songs found.|የተሟላ ነው። አዲስ ዘፈን አልተገኘም።
+Split several artists at|ብዙ አርቲስቶችን በዚህ ለይ
+Do not split|አትለይ
+Analyse new songs|አዳዲስ ዘፈኖችን ተንትን
+Any time|በማንኛውም ጊዜ
+Only while charging|ቻርጅ ሲደረግ ብቻ
+Find duplicates|ድግግሞሾችን ፈልግ
+Same title, artist and length|ተመሳሳይ ርዕስ፣ አርቲስትና ርዝመት
+Duplicates|ድግግሞሾች
+No duplicates found|ድግግሞሽ አልተገኘም
+Missing files|የጠፉ ፋይሎች
+Songs in playlists that were moved|በዝርዝር ውስጥ ያሉ የተዛወሩ ዘፈኖች
+Remove them from playlists|ከዝርዝሮች አስወግዳቸው
+Playlists cleaned up|ዝርዝሮቹ ተጠርገዋል
+Nothing is missing|የጎደለ የለም
+Look for lyrics in|ግጥም የሚፈለግበት
+Song tags. Tap to add a folder of .lrc files|ከዘፈኑ ውስጥ። የ .lrc ፋይሎች አቃፊ ለመጨመር ይንኩ
+Press and hold the cover|ሽፋኑን ተጭነው ይያዙ
+Song details and actions|የዘፈን ዝርዝርና ድርጊቶች
+Hold the cover on the player to try it|ለመሞከር በማጫወቻው ላይ ሽፋኑን ይያዙ
+Previous button|የኋላ አዝራር
+Restarts the song after 3 seconds|ከ3 ሰከንድ በኋላ ዘፈኑን እንደገና ይጀምራል
+Always goes to the previous song|ሁልጊዜ ወደ ያለፈው ዘፈን ይሄዳል
+Quick Settings tile|የፈጣን ቅንብሮች አዝራር
+Shuffle everything|ሁሉንም ቀላቅል
+Background playback|ከበስተጀርባ ማጫወት
+Unrestricted|ያልተገደበ
+Battery saving may stop music. Tap to change|ባትሪ ቁጠባ ሙዚቃን ሊያቆም ይችላል። ለመቀየር ይንኩ
+Cover art cache|የሽፋን ምስሎች ማከማቻ
+Cover cache cleared|የሽፋን ማከማቻ ተጠርጓል
+Playlists, likes, play counts, settings|ዝርዝሮች፣ የተወደዱ፣ የማዳመጥ ብዛት፣ ቅንብሮች
+Save backups to|መጠባበቂያዎች የሚቀመጡበት
+Choose a .dante file|የ .dante ፋይል ይምረጡ
+Import playlists|ዝርዝሮችን አስገባ
+Playlist|ዝርዝር
+Export playlists|ዝርዝሮችን አውጣ
+As .m3u8 files|እንደ .m3u8 ፋይሎች
+You have no playlists yet|ገና ዝርዝር የለዎትም
+Reset settings|ቅንብሮችን መልስ
+Keeps your music and playlists|ሙዚቃዎና ዝርዝሮችዎ ይቆያሉ
+Reset all settings?|ሁሉም ቅንብሮች ይመለሱ?
+Settings are back to normal|ቅንብሮቹ ወደ ነበሩበት ተመልሰዋል
+Rebuild the library|ስብስቡን እንደገና ገንባ
+Scans every folder again|ሁሉንም አቃፊዎች እንደገና ይቃኛል
+Music and audio|ሙዚቃና ድምፅ
+Notifications|ማሳወቂያዎች
+Clear history|ታሪክ አጥፋ
+Plays and recent searches|የተጫወቱና የቅርብ ፍለጋዎች
+Clear listening history?|የማዳመጥ ታሪክ ይጥፋ?
+Play counts and recent searches are removed|የማዳመጥ ብዛትና የቅርብ ፍለጋዎች ይጠፋሉ
+History cleared|ታሪኩ ጠፍቷል
+Update from a file|ከፋይል አዘምን
+Choose the .apk you downloaded|ያወረዱትን .apk ይምረጡ
+Version|ስሪት
+What’s new|ምን አዲስ አለ
+Changes in this version|በዚህ ስሪት የተቀየረው
+0.9.0: choose many songs at once, arrange the Library, search Amharic songs with English letters and any song by its words. Home now opens on For you, New and Forgotten. Journey takes you from one circle to another in the time you have. Practise a part of a song, write a note on it, share its lines as a picture. A lock screen player, a stand for the desk, Android Auto, music that starts with the car, and a lock for Dante itself. The app speaks Amharic, has new icons, and tells you when there is an update.|0.9.0፦ ብዙ ዘፈኖችን በአንድ ጊዜ ይምረጡ፣ ስብስቡን ያደራጁ፣ የአማርኛ ዘፈኖችን በእንግሊዝኛ ፊደል ይፈልጉ፣ ማንኛውንም ዘፈን በግጥሙ ያግኙ። መነሻው አሁን ለእርስዎ፣ አዲስና የተረሱ አለው። “ጉዞ” ባለዎት ጊዜ ከአንድ ክበብ ወደ ሌላው ይወስድዎታል። የዘፈን ክፍል ይለማመዱ፣ ማስታወሻ ይጻፉበት፣ ስንኞቹን እንደ ምስል ያጋሩ። የመቆለፊያ ስክሪን ማጫወቻ፣ የጠረጴዛ መቆሚያ፣ አንድሮይድ አውቶ፣ ከመኪናው ጋር የሚጀምር ሙዚቃ፣ እና ለዳንቴ መቆለፊያ። መተግበሪያው አማርኛ ይናገራል፣ አዳዲስ አዶዎች አሉት፣ ዝማኔ ሲኖርም ይነግርዎታል።
+Supported formats|የሚደገፉ ቅርጸቶች
+Help and tips|እገዛና ምክሮች
+Common questions|የተለመዱ ጥያቄዎች
+Songs missing? Check Music folders and the shortest clip length in Library and scanning.|የጎደለ ዘፈን አለ? በ“ስብስብና ቅኝት” ውስጥ የሙዚቃ አቃፊዎችንና ዝቅተኛውን ርዝመት ያረጋግጡ።
+Nine circles is empty at first. Dante listens to a few seconds of each song to sort them, which takes a while on a big library.|ዘጠኙ ክበቦች መጀመሪያ ባዶ ናቸው። ዳንቴ ለመደርደር የእያንዳንዱን ዘፈን ጥቂት ሰከንዶች ያዳምጣል፤ በትልቅ ስብስብ ጊዜ ይወስዳል።
+Music stops in the background? Allow Unrestricted battery use in Sleep timer and battery.|ሙዚቃ ከበስተጀርባ ይቆማል? በ“የእንቅልፍ ሰዓትና ባትሪ” ውስጥ ያልተገደበ የባትሪ አጠቃቀም ይፍቀዱ።
+Open-source licences|የክፍት ምንጭ ፈቃዶች
+Libraries Dante uses|ዳንቴ የሚጠቀማቸው
+Phone speaker|የስልክ ድምፅ ማጉያ
+Player style|የማጫወቻ ዓይነት
+App font|የጽሑፍ ቅርጽ
+Cover corners|የሽፋን ጥጎች
+Soft|ለስላሳ
+Scan for new music|አዲስ ሙዚቃ ቃኝ
+Names in titles|በርዕስ ውስጥ ያሉ ስሞች
+Auto|ራስ-ሰር
+Read the artist from the title|አርቲስቱን ከርዕሱ አንብብ
+Ignore clips shorter than|ከዚህ ያጠሩትን ተው
+Unknown artist|ያልታወቀ አርቲስት
+Ignore “The” when sorting|ሲደረደር “The”ን ተው
+Group albums by|አልበሞች የሚመደቡት
+Folder|አቃፊ
+Various artists|የተለያዩ አርቲስቶች
+Show guest artists|ተጋባዥ አርቲስቶችን አሳይ
+Mix|ቅንብር
+On this day|በዚህች ቀን
+Songs you loved|የወደዷቸው ዘፈኖች
+Never played|ያልተጫወቱ
+List|ዝርዝር
+Nothing here|እዚህ ምንም የለም
+Single|ነጠላ
+Nothing playing|ምንም እየተጫወተ አይደለም
+Smart shuffle|ብልህ መቀላቀል
+Complete my songs|ዘፈኖቼን አሟላ
+Missing covers|የጎደሉ ሽፋኖች
+Missing details|የጎደሉ ዝርዝሮች
+Missing lyrics|የጎደሉ ግጥሞች
+Nothing new found|አዲስ ነገር አልተገኘም
+Waiting for Wi-Fi. Mobile data is off in Settings|Wi-Fi በመጠበቅ ላይ። የሞባይል ዳታ በቅንብሮች ጠፍቷል
+The service is busy. Try again in a minute|አገልግሎቱ ተጨናንቋል። ከደቂቃ በኋላ ይሞክሩ
+The internet is off in Settings|ኢንተርኔት በቅንብሮች ጠፍቷል
+Lyrics added|ግጥም ተጨምሯል
+Details|ዝርዝር
+Sync lyrics by itself|ግጥሙን በራስህ አስማማ
+Stop playing after|ከዚህ በኋላ አቁም
+Artist photos|የአርቲስት ፎቶዎች
+Stand mode|የመቆሚያ ሁነታ
+Could not sync this song|ይህን ዘፈን ማስማማት አልተቻለም
+Synced, but the voice was hard to hear. Check it|ተስማምቷል፣ ግን ድምፁ በግልጽ አልተሰማም። ያረጋግጡ
+Lyrics synced|ግጥሙ ተስማምቷል
+Still|ዝምታ
+Drift|ንፋስ
+Ease|እርጋታ
+Sway|ውዝዋዜ
+Pulse|ትርታ
+Drive|ግስጋሴ
+Blaze|ነበልባል
+Fury|ቁጣ
+Inferno|እቶን
+Late night|እኩለ ሌሊት
+Morning|ጠዋት
+Afternoon|ከሰዓት
+Evening|ምሽት
+The heat you like at this hour|በዚህ ሰዓት የሚወዱት ሙቀት
+Low heat for quiet hours|ለጸጥተኛ ሰዓታት ዝቅ ያለ ሙቀት
+An easy start|ቀለል ያለ ጅማሬ
+Keeps you moving|እንቅስቃሴዎን የሚያስቀጥል
+Warm and steady|ሞቅ ያለና የተረጋጋ
+Daily mix|የዕለቱ ቅንብር
+Favourites and close neighbours|የሚወዷቸውና የሚቀርቧቸው
+A new handful every day|በየቀኑ አዲስ ምርጫ
+Slow burn|ቀስ እያለ የሚሞቅ
+Starts still, ends blazing|በዝምታ ይጀምራል፣ በነበልባል ያበቃል
+Cool down|ማብረጃ
+From high heat to a hush|ከከፍተኛ ሙቀት ወደ ጸጥታ
+Been a while|ከቆየ በኋላ
+You loved these, then stopped|ወደዋቸው ነበር፣ ከዚያ ተዋቸው
+Waiting on your phone|በስልክዎ እየጠበቁ ያሉ
+And songs that sit next to them|እና ከጎናቸው የሚሆኑ ዘፈኖች
+For you|ለእርስዎ
+Liked songs|የተወደዱ ዘፈኖች
+Tell me about updates|ስለ ዝማኔ ንገረኝ
+Dark theme at night|ሌሊት ጨለማ ገጽታ
+Pure black in battery saver|በባትሪ ቁጠባ ሙሉ ጥቁር
+Protect readability|ለንባብ ምቹ አድርግ
+Slow drift|ቀስ ያለ እንቅስቃሴ
+Reduce motion|እንቅስቃሴን ቀንስ
+Vibrate on touch|ሲነካ ንዝረት
+Swipe the mini player|ትንሹን ማጫወቻ ያንሸራትቱ
+Play next|ቀጥሎ አጫውት
+Plays after this song|ከዚህ ዘፈን በኋላ ይጫወታል
+Add to queue|ወደ ተራ ጨምር
+Added to queue|ወደ ተራ ተጨምሯል
+Remove from Liked|ከተወደዱ አስወግድ
+Like|ውደድ
+Added to Liked|ወደ ተወደዱ ተጨምሯል
+Removed from Liked|ከተወደዱ ተወግዷል
+Go to album|ወደ አልበሙ ሂድ
+Mix from this song|ከዚህ ዘፈን ቅንብር ሥራ
+Add or edit lyrics|ግጥም ጨምር ወይም አስተካክል
+Edit the note|ማስታወሻውን አስተካክል
+Add a note|ማስታወሻ ጨምር
+Repeat it, slower if you like|ደጋግመው፣ ከፈለጉ ቀስ አድርገው
+Hide this song|ይህን ዘፈን ደብቅ
+Hidden from Dante|ከዳንቴ ተደብቋል
+Use the internet?|ኢንተርኔት ይጠቀም?
+Dante is offline until you choose|እስኪመርጡ ድረስ ዳንቴ ከኢንተርኔት ውጭ ነው
+Dante sends the song’s name to find lyrics, covers and details. Your music files never leave the phone.|ዳንቴ ግጥም፣ ሽፋንና ዝርዝር ለማግኘት የዘፈኑን ስም ይልካል። የሙዚቃ ፋይሎችዎ ከስልኩ አይወጡም።
+On Wi-Fi only|በ Wi-Fi ብቻ
+On Wi-Fi and mobile data|በ Wi-Fi እና በሞባይል ዳታ
+Wi-Fi + data|Wi-Fi + ዳታ
+Stay offline|ከኢንተርኔት ውጭ ቆይ
+Note|ማስታወሻ
+One line about this song|ስለዚህ ዘፈን አንድ መስመር
+Note saved|ማስታወሻው ተቀምጧል
+Remove the note|ማስታወሻውን አስወግድ
+Note removed|ማስታወሻው ተወግዷል
+New playlist name|የአዲስ ዝርዝር ስም
+Create|ፍጠር
+Pause|አቁም
+Home|መነሻ
+Kind|ዓይነት
+Mix, made on your phone|በስልክዎ የተሠራ ቅንብር
+Heat|ሙቀት
+Format|ቅርጸት
+Make it again|እንደገና ሥራው
+Here is a new one|አዲስ ይኸው
+Edit album|አልበም አስተካክል
+Choose songs|ዘፈኖችን ምረጥ
+Delete playlist|ዝርዝሩን ሰርዝ
+System|የስልኩ
+Light|ብርሃን
+Dark|ጨለማ
+Now from|አሁን ከ
+Every screen follows the cover|ሁሉም ገጾች ሽፋኑን ይከተላሉ
+Off. Dante keeps one colour.|ጠፍቷል። ዳንቴ አንድ ቀለም ይይዛል።
+Style|ዓይነት
+Strength|ጥንካሬ
+Now playing and lyrics|ማጫወቻና ግጥም
+Fills the screen with the cover colour|ስክሪኑን በሽፋኑ ቀለም ይሞላል
+Home, library and settings|መነሻ፣ ስብስብና ቅንብሮች
+Tints every screen|ሁሉንም ገጾች ያቀልማል
+Mini player|ትንሹ ማጫወቻ
+Coloured bar above the tabs|ከትሮቹ በላይ ያለ ባለ ቀለም አሞሌ
+Colours move gently while music plays|ሙዚቃ ሲጫወት ቀለሞቹ ቀስ ብለው ይንቀሳቀሳሉ
+Dims colours that clash with text|ከጽሑፍ ጋር የሚጋጩ ቀለሞችን ያደበዝዛል
+Schedule|የጊዜ ሰሌዳ
+Switches to AMOLED|ወደ AMOLED ይቀየራል
+Layout|አቀማመጥ
+Card|ካርድ
+Full cover|ሙሉ ሽፋን
+Vinyl|ሸክላ
+Seek bar|የጊዜ አሞሌ
+Wavy|ሞገድ
+Loudness|ጩኸት
+Line|መስመር
+Square|ማዕዘን
+Round|ክብ
+Album grid|የአልበም ሰንጠረዥ
+2 across|2 በረድፍ
+3 across|3 በረድፍ
+Show file format|የፋይል ቅርጸት አሳይ
+Calm|ረጋ ያለ
+Bright|ደማቅ
+Share the card|ካርዱን አጋራ
+Instagram story|የኢንስታግራም ስቶሪ
+Tall, fills the screen|ረጅም፣ ስክሪኑን ይሞላል
+Instagram post|የኢንስታግራም ፖስት
+4 by 5|4 በ 5
+Another app, as a story|ሌላ መተግበሪያ፣ እንደ ስቶሪ
+Another app, as a post|ሌላ መተግበሪያ፣ እንደ ፖስት
+Save to the gallery|ወደ ጋለሪ አስቀምጥ
+Nothing found online|በኢንተርኔት አልተገኘም
+That picture could not be opened|ምስሉን መክፈት አልተቻለም
+A song needs a title|ዘፈን ርዕስ ያስፈልገዋል
+Saved in Dante|በዳንቴ ተቀምጧል
+Saved to the file|በፋይሉ ላይ ተቀምጧል
+Edit song|ዘፈን አስተካክል
+Find online|በኢንተርኔት ፈልግ
+Several, type to change all|የተለያዩ፣ ሁሉንም ለመቀየር ይጻፉ
+Same as artist|ከአርቲስቱ ጋር ተመሳሳይ
+Other players and a new phone see them too|ሌሎች ማጫወቻዎችና አዲስ ስልክም ያያቸዋል
+Only Dante shows them, the file stays as it is|ዳንቴ ብቻ ያሳየዋል፣ ፋይሉ አይቀየርም
+Saving|በማስቀመጥ ላይ
+Custom|የራስ
+Bass boost|ባስ ማጉያ
+Stereo width|የስቴሪዮ ስፋት
+Pre-amp|ቅድመ-ማጉያ
+Balance|ሚዛን
+Center|መሃል
+Change song|ዘፈን ቀይር
+Swipe the cover|ሽፋኑን ያንሸራትቱ
+Skip 10 seconds|10 ሰከንድ ዝለል
+Double-tap a side|ጎኑን ሁለት ጊዜ ይንኩ
+Close the player|ማጫወቻውን ዝጋ
+Swipe down|ወደ ታች ያንሸራትቱ
+Open the queue|ተራውን ክፈት
+Swipe up on the player|በማጫወቻው ላይ ወደ ላይ ያንሸራትቱ
+Song actions|የዘፈን ድርጊቶች
+Press and hold|ተጭነው ይያዙ
+Sideways, or up to open|ወደ ጎን፣ ለመክፈት ወደ ላይ
+Switch tabs|ትሮችን ቀይር
+Slide along the tab bar|በትር አሞሌው ላይ ያንሸራትቱ
+Library sections|የስብስብ ክፍሎች
+Swipe the list sideways|ዝርዝሩን ወደ ጎን ያንሸራትቱ
+Choose several|ብዙ ምረጥ
+Hold a song, then slide along the covers|ዘፈን ይያዙ፣ ከዚያ በሽፋኖቹ ላይ ያንሸራትቱ
+Arrange sections|ክፍሎችን አደራጅ
+Hold Songs, Albums or Artists|ዘፈኖች፣ አልበሞች ወይም አርቲስቶችን ይያዙ
+Edit the queue|ተራውን አስተካክል
+Right: next. Left: remove|ቀኝ፦ ቀጣይ። ግራ፦ አስወግድ
+Go back|ተመለስ
+Swipe in from the left edge|ከግራ ጠርዝ ያንሸራትቱ
+In great shape|በጥሩ ሁኔታ ላይ
+Looking good|ጥሩ ነው
+Some gaps|ጥቂት ክፍተቶች
+Needs some care|እንክብካቤ ይፈልጋል
+Every song has its cover and details|ሁሉም ዘፈኖች ሽፋንና ዝርዝር አላቸው
+Find it all online|ሁሉንም በኢንተርኔት ፈልግ
+You can leave this page. It carries on by itself|ገጹን መልቀቅ ይችላሉ። በራሱ ይቀጥላል
+Still counting|በመቁጠር ላይ
+See them, or fill the gaps online|ይመልከቱ፣ ወይም በኢንተርኔት ይሙሉ
+Compare them and keep the best|ያነጻጽሩና ምርጡን ያስቀሩ
+Under 112 kbps|ከ112 kbps በታች
+Nothing to do|የሚሠራ የለም
+Still sorting your songs by heat|ዘፈኖችዎን በሙቀት በመደርደር ላይ
+Crossfade|መሸጋገሪያ
+Tip: a little Crossfade in Playback makes this even smoother|ምክር፦ በ“ማጫወት” ውስጥ ትንሽ መሸጋገሪያ ይህን ይበልጥ ያለሰልሳል
+All|ሁሉም
+Pull down to rescan|ለመቃኘት ወደ ታች ይጎትቱ
+Swipe between library sections|በስብስብ ክፍሎች መካከል ያንሸራትቱ
+Show only these in Songs and Albums|በዘፈኖችና አልበሞች ውስጥ እነዚህን ብቻ አሳይ
+Every song|ሁሉም ዘፈኖች
+Better than CD|ከሲዲ የተሻለ
+New playlist|አዲስ ዝርዝር
+A to Z|ከሀ እስከ ፐ
+No songs to shuffle yet|የሚቀላቀል ዘፈን ገና የለም
+Tap the heart on a song and it will wait for you here.|የዘፈን ልብ ምልክት ይንኩ፤ እዚህ ይጠብቅዎታል።
+Songs you play show up here.|የሚያጫውቷቸው ዘፈኖች እዚህ ይታያሉ።
+Looking for your songs|ዘፈኖችዎን በመፈለግ ላይ
+Nothing here yet. Pull down to scan again.|እዚህ ገና ምንም የለም። እንደገና ለመቃኘት ወደ ታች ይጎትቱ።
+Start here|ከዚህ ጀምር
+End here|እዚህ ጨርስ
+Normal|መደበኛ
+Repeating|እየደገመ ነው
+Repeat this part|ይህን ክፍል ደግም
+Playing on as usual|እንደተለመደው እየተጫወተ ነው
+Keep the screen on|ስክሪኑን አብርተህ አቆይ
+Lyrics replaced|ግጥሙ ተተክቷል
+Which lyrics?|የትኛው ግጥም?
+Use these lyrics|ይህን ግጥም ተጠቀም
+Back to the list|ወደ ዝርዝሩ ተመለስ
+Search with other words|በሌላ ቃል ፈልግ
+Search for lyrics|ግጥም ፈልግ
+Song, artist|ዘፈን፣ አርቲስት
+Open in the browser|በአሳሽ ክፈት
+Search in Amharic|በአማርኛ ፈልግ
+Gospel songs on WikiMezmur|መዝሙሮች በ WikiMezmur
+Opens in your browser|በአሳሽዎ ይከፈታል
+Bluetooth delay|የብሉቱዝ መዘግየት
+Sync again|እንደገና አስማማ
+Dante listens and times each line|ዳንቴ አዳምጦ እያንዳንዱን ስንኝ በጊዜው ያስቀምጣል
+Fix the timing|ጊዜውን አስተካክል
+Tap along instead|በምትኩ እየነኩ ይከተሉ
+Move one line, or tap along|አንድ ስንኝ ያንቀሳቅሱ፣ ወይም እየነኩ ይከተሉ
+Tap as each line starts|እያንዳንዱ ስንኝ ሲጀምር ይንኩ
+Find other lyrics|ሌላ ግጥም ፈልግ
+Looks online|በኢንተርኔት ይፈልጋል
+Nothing else found|ሌላ አልተገኘም
+Looking for lyrics|ግጥም በመፈለግ ላይ
+Make a picture to share|ለማጋራት ምስል ሥራ
+A few lines with the cover|ጥቂት ስንኞች ከሽፋኑ ጋር
+Edit the words|ቃላቱን አስተካክል
+Copy lyrics|ግጥሙን ቅዳ
+Lyrics copied|ግጥሙ ተቀድቷል
+Remove lyrics|ግጥሙን አስወግድ
+Lyrics removed|ግጥሙ ተወግዷል
+Show synced lyrics|የተስማማ ግጥም አሳይ
+Lyrics text size|የግጥም ጽሑፍ መጠን
+Synced by Dante|በዳንቴ የተስማማ
+Found online|በኢንተርኔት የተገኘ
+Timed by you|በእርስዎ የተስተካከለ
+Timing from the song|ጊዜው ከዘፈኑ
+Not found online|በኢንተርኔት አልተገኘም
+No lyrics yet|ገና ግጥም የለም
+You can leave this page. Dante keeps looking and adds them to the song.|ገጹን መልቀቅ ይችላሉ። ዳንቴ መፈለጉን ይቀጥላል፣ ወደ ዘፈኑም ይጨምረዋል።
+Try other words, or paste them yourself.|ሌላ ቃል ይሞክሩ፣ ወይም ራስዎ ይለጥፉ።
+Dante adds them to the song file and follows every line.|ዳንቴ ወደ ዘፈኑ ፋይል ይጨምረዋል፣ እያንዳንዱንም ስንኝ ይከተላል።
+Tap a line to jump there|ወደዚያ ለመዝለል ስንኙን ይንኩ
+New|አዲስ
+Forgotten|የተረሱ
+Today|ዛሬ
+Yesterday|ትናንት
+The latest songs you added|በመጨረሻ የጨመሯቸው ዘፈኖች
+Songs you love and then leave alone for a month gather here.|ወደዋቸው ለአንድ ወር ያልሰሟቸው ዘፈኖች እዚህ ይሰበሰባሉ።
+Albums asleep|የተኙ አልበሞች
+Sorting|በመደርደር ላይ
+No songs in this circle|በዚህ ክበብ ዘፈን የለም
+Sort my library by heat|ስብስቤን በሙቀት ደርድር
+No songs found|ዘፈን አልተገኘም
+Dante needs to see your music|ዳንቴ ሙዚቃዎን ማየት ያስፈልገዋል
+This takes a moment the first time.|ለመጀመሪያ ጊዜ ትንሽ ይቆያል።
+Copy music to your phone, then scan again.|ሙዚቃ ወደ ስልክዎ ቀድተው እንደገና ይቃኙ።
+Allow access to music and audio on this phone.|በዚህ ስልክ ላይ ሙዚቃና ድምፅ እንዲደርስ ይፍቀዱ።
+Scan again|እንደገና ቃኝ
+Allow access|ፍቀድ
+Swipe the cover to change song|ዘፈን ለመቀየር ሽፋኑን ያንሸራትቱ
+Double-tap a side to skip 10 s|10 ሰከንድ ለመዝለል ጎኑን ሁለት ጊዜ ይንኩ
+Shuffle on|መቀላቀል በርቷል
+Shuffle off|መቀላቀል ጠፍቷል
+Repeat|ድገም
+Repeat off|መድገም ጠፍቷል
+Repeat the queue|ተራውን ድገም
+Repeat this song|ይህን ዘፈን ድገም
+Monthly Wrapped|የወሩ ማጠቃለያ
+Automatic backup|ራስ-ሰር መጠባበቂያ
+Weekly|በየሳምንቱ
+Monthly|በየወሩ
+Artist, album, year or cover for all of them|ለሁሉም አርቲስት፣ አልበም፣ ዓመት ወይም ሽፋን
+Find covers and details|ሽፋንና ዝርዝር ፈልግ
+Fills in only what is missing|የጎደለውን ብቻ ይሞላል
+Hide from Dante|ከዳንቴ ደብቅ
+Remove from this playlist|ከዚህ ዝርዝር አስወግድ
+Delete the playlist|ዝርዝሩን ሰርዝ
+Delete the playlists|ዝርዝሮቹን ሰርዝ
+The songs stay|ዘፈኖቹ ይቆያሉ
+Deleted|ተሰርዟል
+Delete from the phone|ከስልኩ ሰርዝ
+Delete|ሰርዝ
+The files leave the phone for good|ፋይሎቹ ከስልኩ ለዘለዓለም ይጠፋሉ
+This cannot be undone. To only take them out of Dante, hide them instead.|ይህ ሊመለስ አይችልም። ከዳንቴ ብቻ ለማውጣት በምትኩ ይደብቋቸው።
+Nothing was deleted|ምንም አልተሰረዘም
+More|ተጨማሪ
+Swipe down to close|ለመዝጋት ወደ ታች ያንሸራትቱ
+Swipe up for the queue|ለተራ ወደ ላይ ያንሸራትቱ
+Leave without saving?|ሳያስቀምጡ ይወጣሉ?
+Your changes will be lost|ለውጦችዎ ይጠፋሉ
+Keep editing|ማስተካከል ቀጥል
+Leave|ውጣ
+Swipe songs in the queue|በተራ ውስጥ ዘፈኖችን ያንሸራትቱ
+Plays next|ቀጥሎ ይጫወታል
+Removed from queue|ከተራ ተወግዷል
+The queue is empty|ተራው ባዶ ነው
+Turn shuffle off|መቀላቀል አጥፋ
+Shuffle what is left|የቀረውን ቀላቅል
+Clear what is next|ቀጣዮቹን አጽዳ
+Queue cleared|ተራው ጸድቷል
+Nothing yet. Still reading the lyrics in your songs.|ገና አልተገኘም። በዘፈኖችዎ ውስጥ ያሉ ግጥሞችን በማንበብ ላይ።
+Nothing matches. Check the spelling or rescan your folders.|የሚመሳሰል የለም። አጻጻፉን ያረጋግጡ ወይም አቃፊዎችን እንደገና ይቃኙ።
+Show fewer|ጥቂቱን አሳይ
+Playback|ማጫወት
+Between songs|በዘፈኖች መካከል
+Keep albums uncrossed|አልበሞችን አታሸጋግር
+No crossfade inside one album|በአንድ አልበም ውስጥ ያለ መሸጋገሪያ
+Fade on play and pause|ሲጀምርና ሲቆም ቀስ በል
+Soft start and stop|ለስላሳ አጀማመርና አቋቋም
+Skip silence|ዝምታን ዝለል
+Trims quiet starts and endings|ጸጥ ያሉ መጀመሪያና መጨረሻዎችን ይቆርጣል
+Loudness and speed|ጩኸትና ፍጥነት
+Volume levelling (ReplayGain)|ድምፅ ማመጣጠን (ReplayGain)
+Song|ዘፈን
+Pre-amp without tags|ያለ መረጃ ቅድመ-ማጉያ
+Playback speed|የማጫወት ፍጥነት
+Keep pitch when speed changes|ፍጥነት ሲቀየር ቃናውን ጠብቅ
+Voices stay natural|ድምፆች ተፈጥሯዊ ይሆናሉ
+Spreads out artists and recent plays|አርቲስቶችንና በቅርብ የተሰሙትን ያራርቃል
+Remember the queue|ተራውን አስታውስ
+Pick up where you left off|ካቆሙበት ይቀጥላል
+Resume long tracks|ረጃጅሞቹን ካቆሙበት ቀጥል
+For files over 20 minutes|ከ20 ደቂቃ በላይ ለሆኑ ፋይሎች
+Interruptions|መቋረጦች
+Pause when headphones unplug|ማዳመጫው ሲነቀል አቁም
+Wired and Bluetooth|ባለ ገመድና ብሉቱዝ
+Resume when they reconnect|ሲገናኝ ቀጥል
+Within 10 minutes|በ10 ደቂቃ ውስጥ
+Lower volume for notifications|ለማሳወቂያ ድምፅ ቀንስ
+Instead of pausing|ከማቆም ይልቅ
+Resume after calls|ከጥሪ በኋላ ቀጥል
+Continues once you hang up|ስልኩን ሲዘጉ ይቀጥላል
+Stop when the app is swiped away|መተግበሪያው ሲዘጋ አቁም
+Otherwise music keeps playing|አለበለዚያ ሙዚቃው ይቀጥላል
+Audio output|የድምፅ ውጤት
+Limiter|ገደብ
+Prevents clipping from boosts|ሲጎላ መሰንጠቅን ይከላከላል
+Mono audio|ሞኖ ድምፅ
+Both channels in each ear|ሁለቱም በእያንዳንዱ ጆሮ
+Devices|መሣሪያዎች
+Opens Android settings|የአንድሮይድ ቅንብሮችን ይከፍታል
+Volume limit on headphones|በማዳመጫ ላይ የድምፅ ገደብ
+Library and scanning|ስብስብና ቅኝት
+Runs when files change|ፋይሎች ሲቀየሩ ይሠራል
+Keep all|ሁሉንም አስቀር
+Sorting and grouping|አደራደርና አመዳደብ
+Also “A” and “An”|“A” እና “An” ጭምር
+Lists people who appear on one song|በአንድ ዘፈን ብቻ ያሉትን ይዘረዝራል
+Tempo and loudness, worked out on phone|ፍጥነትና ጩኸት፣ በስልኩ ላይ የሚሰላ
+Clean up|ጽዳት
+Lyrics, names and covers|ግጥም፣ ስሞችና ሽፋኖች
+Scrolls with the song|ከዘፈኑ ጋር ይሄዳል
+Dante listens to the song and times each line|ዳንቴ ዘፈኑን አዳምጦ እያንዳንዱን ስንኝ በጊዜው ያስቀምጣል
+While lyrics are open|ግጥም ሲከፈት
+Moves the song to that line|ዘፈኑን ወደዚያ ስንኝ ይወስዳል
+Names and covers|ስሞችና ሽፋኖች
+For songs named “Riptide - Vance Joy”|እንደ “Riptide - Vance Joy” ለተሰየሙ
+Details, covers and lyrics show in other players too|ዝርዝር፣ ሽፋንና ግጥም በሌሎች ማጫወቻዎችም ይታያል
+Online|ኢንተርኔት
+Fills in the whole library by itself|ሙሉ ስብስቡን በራሱ ይሞላል
+Pictures for songs without one|ምስል ለሌላቸው ዘፈኖች
+Artist, album, year, track and genre|አርቲስት፣ አልበም፣ ዓመት፣ ቁጥርና ዘውግ
+Timed line by line when possible|ከተቻለ በየስንኙ በጊዜው
+Real faces in Artists, from Deezer|በአርቲስቶች ውስጥ እውነተኛ ፊቶች፣ ከ Deezer
+Headset and gestures|ማዳመጫና የጣት እንቅስቃሴ
+Headset button|የማዳመጫ አዝራር
+On the player|በማጫወቻው ላይ
+Left for next, right for previous|ግራ ለቀጣይ፣ ቀኝ ላለፈው
+Back to the last screen|ወደ ቀድሞው ገጽ
+Left goes back, right goes ahead|ግራ ወደኋላ፣ ቀኝ ወደፊት
+From anywhere on the player|በማጫወቻው ከየትም
+Light tick on buttons and sliders|በአዝራሮች ላይ ቀላል ንዝረት
+Lists and tabs|ዝርዝሮችና ትሮች
+Sideways changes song, up opens it|ወደ ጎን ዘፈን ይቀይራል፣ ወደ ላይ ይከፍታል
+Switch screens without lifting|ጣት ሳያነሱ ገጽ ይቀይሩ
+Songs, albums, artists and more|ዘፈኖች፣ አልበሞች፣ አርቲስቶችና ሌሎች
+Right plays next, left removes|ቀኝ ቀጥሎ ያጫውታል፣ ግራ ያስወግዳል
+At the top of the library|በስብስቡ አናት ላይ
+Gesture guide|የእንቅስቃሴ መመሪያ
+See every gesture move|ሁሉንም እንቅስቃሴዎች ይመልከቱ
+Hands-free|ያለ እጅ
+Shake to skip|ለመዝለል ያናውጡ
+While music plays|ሙዚቃ ሲጫወት
+Widgets and tile|ዊጀቶችና አዝራር
+On your phone|በስልክዎ ላይ
+Add a widget|ዊጀት ጨምር
+Now playing, bar, cover and nine circles|የሚጫወተው፣ አሞሌ፣ ሽፋንና ዘጠኙ ክበቦች
+Widget background|የዊጀት ዳራ
+Art gradient|የሽፋን ቀለም
+Theme|ገጽታ
+Clear|ግልጽ
+Widget opacity|የዊጀት ድፍንነት
+Lock screen, stand and car|መቆለፊያ፣ መቆሚያና መኪና
+Lock screen|የመቆለፊያ ስክሪን
+Big cover and controls over the lock screen|በመቆለፊያ ስክሪን ላይ ትልቅ ሽፋንና አዝራሮች
+Close button in the notification|በማሳወቂያ ውስጥ የመዝጊያ አዝራር
+A small ✕ that ends the music and Dante|ሙዚቃውንና ዳንቴን የሚዘጋ ትንሽ ✕
+On the desk|በጠረጴዛ ላይ
+Turn the phone sideways while it charges and Dante is open|ዳንቴ ተከፍቶ ስልኩ ቻርጅ ሲደረግ ወደ ጎን ያዙሩት
+Dim the stand at night|ሌሊት መቆሚያውን አደብዝዝ
+From 22:00 to 06:00|ከ22:00 እስከ 06:00
+In the car|በመኪና ውስጥ
+Sleep timer and battery|የእንቅልፍ ሰዓትና ባትሪ
+Finish the last song|የመጨረሻውን ዘፈን ጨርስ
+Never cuts off mid-song|በመሃል አያቋርጥም
+Fade out over|ቀስ ብሎ የሚጠፋበት
+No fade|ያለ ማደብዘዝ
+Shake to add 10 minutes|10 ደቂቃ ለመጨመር ያናውጡ
+While the timer runs|ሰዓቱ ሲሠራ
+Battery and storage|ባትሪና ማከማቻ
+Still gradients in battery saver|በባትሪ ቁጠባ ቀለሞችን አቁም
+Stops the slow drift|ቀስ ያለውን እንቅስቃሴ ያቆማል
+Cache limit|የማከማቻ ገደብ
+Backup and import|መጠባበቂያና ማስገባት
+Backup|መጠባበቂያ
+Start over|እንደገና ጀምር
+Privacy and permissions|ግላዊነትና ፈቃዶች
+Lock|መቆለፊያ
+Opens with your fingerprint, face or PIN|በጣት አሻራ፣ በፊት ወይም በፒን ይከፈታል
+Song names on the lock screen|የዘፈን ስሞች በመቆለፊያ ስክሪን
+Also while Dante is locked|ዳንቴ ተቆልፎም ቢሆን
+Permissions|ፈቃዶች
+Privacy|ግላዊነት
+Keep listening history|የማዳመጥ ታሪክ ያዝ
+Stored on this phone only|በዚህ ስልክ ላይ ብቻ ይቀመጣል
+Shows your month when it ends|ወሩ ሲያልቅ ያሳያል
+Private session|የግል ማዳመጥ
+Nothing is counted until you turn it off|እስኪያጠፉት ምንም አይቆጠርም
+App|መተግበሪያ
+A short note at the top when Dante opens|ዳንቴ ሲከፈት ከላይ አጭር ማሳወቂያ
+Stops drifting colours and slides|የሚንቀሳቀሱ ቀለሞችንና ሽግግሮችን ያቆማል
+Help|እገዛ
+Replay the intro|መግቢያውን እንደገና አሳይ
+Splash and welcome screens|የመክፈቻና የእንኳን ደህና መጡ ገጾች
+Look|ገጽታ
+Your music|ሙዚቃዎ
+Synced lyrics, artist names, editing|የተስማማ ግጥም፣ የአርቲስት ስሞች፣ ማስተካከያ
+Home screen, Quick Settings|መነሻ ስክሪን፣ ፈጣን ቅንብሮች
+Crossfade, ReplayGain, speed|መሸጋገሪያ፣ ReplayGain፣ ፍጥነት
+Effects, volume limit, profiles|ተጽዕኖዎች፣ የድምፅ ገደብ፣ መገለጫዎች
+Swipes, taps, shake|ማንሸራተት፣ መንካት፣ ማናወጥ
+Big controls, desk clock, Android Auto|ትላልቅ አዝራሮች፣ የጠረጴዛ ሰዓት፣ አንድሮይድ አውቶ
+Timer is off|ሰዓቱ ጠፍቷል
+Your week, top songs and your heat|ሳምንትዎ፣ ምርጥ ዘፈኖችና ሙቀትዎ
+Playlists, likes and settings|ዝርዝሮች፣ የተወደዱና ቅንብሮች
+Online for lyrics, covers and details|ለግጥም፣ ሽፋንና ዝርዝር ኢንተርኔት ይጠቀማል
+Working offline|ከኢንተርኔት ውጭ እየሠራ ነው
+Version, formats, help|ስሪት፣ ቅርጸቶች፣ እገዛ
+Week|ሳምንት
+Month|ወር
+Sun|እሑድ
+Mon|ሰኞ
+Tue|ማክሰ
+Wed|ረቡዕ
+Thu|ሐሙስ
+Fri|ዓርብ
+Sat|ቅዳሜ
+Your last month, ready to share|ያለፈው ወርዎ፣ ለማጋራት ዝግጁ
+History is off|ታሪክ ጠፍቷል
+Nothing here yet|እዚህ ገና ምንም የለም
+Play some music and this page fills itself. It never leaves your phone.|ሙዚቃ ያጫውቱ፣ ይህ ገጽ በራሱ ይሞላል። ከስልክዎ ፈጽሞ አይወጣም።
+No music in this time yet.|በዚህ ጊዜ ገና ሙዚቃ የለም።
+Since Dante started counting|ዳንቴ መቁጠር ከጀመረ ጀምሮ
+Different songs|የተለያዩ ዘፈኖች
+Different artists|የተለያዩ አርቲስቶች
+Busiest hour|ብዙ የሰሙበት ሰዓት
+Days in a row|ተከታታይ ቀናት
+Back to the usual order|ወደ ተለመደው ቅደም ተከተል ተመልሷል
+Hidden|የተደበቀ
+Opens first|መጀመሪያ ይከፈታል
+Tap along|እየነኩ ይከተሉ
+Get started|ጀምር
+Allow and continue|ፈቅደህ ቀጥል
+Continue|ቀጥል
+Scan my music|ሙዚቃዬን ቃኝ
+Open Dante|ዳንቴን ክፈት
+You can allow it later from Home|በኋላ ከመነሻ መፍቀድ ይችላሉ
+Needed to find and play your files|ፋይሎችዎን ለማግኘትና ለማጫወት ያስፈልጋል
+Controls on the lock screen|በመቆለፊያ ስክሪን ላይ አዝራሮች
+Finds missing covers, lyrics and details online, on Wi-Fi. Sends names only, never your files.|የጎደሉ ሽፋኖችን፣ ግጥሞችንና ዝርዝሮችን በ Wi-Fi ይፈልጋል። ስሞችን ብቻ ይልካል፣ ፋይሎችዎን ፈጽሞ።
+Time my lyrics|ግጥሜን አስማማ
+Add the words once and Dante syncs every line, on this phone|ቃላቱን አንድ ጊዜ ይጨምሩ፣ ዳንቴ እያንዳንዱን ስንኝ በዚህ ስልክ ላይ ያስማማል
+Back up every week|በየሳምንቱ መጠባበቂያ አስቀምጥ
+Hold your home screen, then choose Widgets|መነሻ ስክሪኑን ይያዙ፣ ከዚያ Widgets ይምረጡ
+Lyrics saved|ግጥሙ ተቀምጧል
+Saved. Dante is timing the lines|ተቀምጧል። ዳንቴ ስንኞቹን በማስማማት ላይ ነው
+Share this page|ይህን ገጽ አጋራ
+Swipe first to pick another one|ሌላ ለመምረጥ መጀመሪያ ያንሸራትቱ
+song|ዘፈን
+Nine|ዘጠኙ
+circles|ክበቦች
+Flat|መደበኛ
+Warm|ሞቅ ያለ
+Bass|ባስ
+Vocal|ድምፃዊ
+Play this circle|ይህን ክበብ አጫውት
+Heat, circle 1 to 9|ሙቀት፣ ክበብ ከ1 እስከ 9
+Close player|ማጫወቻውን ዝጋ
+Song position|የዘፈኑ ቦታ
+Previous song, hold to rewind|ያለፈው ዘፈን፣ ለመመለስ ይያዙ
+Next song, hold to fast forward|ቀጣይ ዘፈን፣ ለማፍጠን ይያዙ
+Ten band equalizer|ባለ አሥር ኢኳላይዘር
+Square, 2×2|ካሬ፣ 2×2
+Wide, 4×2|ሰፊ፣ 4×2
+Bar, 4×1|አሞሌ፣ 4×1
+Moss|ሻጋታ አረንጓዴ
+Purgatorio|ፑርጋቶሪዮ
+Paradiso|ፓራዲሶ
+Tonal|ቃና
+Glow|ፍካት
+Mesh|ድብልቅ
+Full|ሙሉ
+FLAC, bit depth and sample rate|FLAC፣ ጥልቀትና የናሙና ፍጥነት
+Close queue|ተራውን ዝጋ
+Save queue as playlist|ተራውን እንደ ዝርዝር አስቀምጥ
+Dither|ዲዘር
+Cleaner quiet passages with effects on|ተጽዕኖ ሲበራ ጸጥ ያሉ ክፍሎችን ያጠራል
+Dante keeps a separate sound for each kind of output and switches when you connect or unplug something.|ዳንቴ ለእያንዳንዱ የድምፅ መውጫ የተለየ ድምፅ ይይዛል፣ ሲያገናኙ ወይም ሲነቅሉ ይቀይራል።
+Android matches songs to this rate|አንድሮይድ ዘፈኖችን ከዚህ ፍጥነት ጋር ያመሳስላል
+Semicolon, slash, “feat.”|ነጠላ ሰረዝ፣ ሕዝባር፣ “feat.”
+Semicolon|ነጠላ ሰረዝ
+Song – Artist|ዘፈን – አርቲስት
+Artist – Song|አርቲስት – ዘፈን
+Dante puts the artist and the short title into each file, so other players see them too. Look through Artists first: a wrong one is easier to fix before.|ዳንቴ አርቲስቱንና አጭሩን ርዕስ በእያንዳንዱ ፋይል ላይ ይጽፋል፤ ሌሎች ማጫወቻዎችም ያዩታል። መጀመሪያ አርቲስቶችን ይመልከቱ፤ ስህተት ካለ አስቀድሞ ማረም ይቀላል።
+For files with no useful name|ጠቃሚ ስም ለሌላቸው ፋይሎች
+Paste your AcoustID key|የ AcoustID ቁልፍዎን ይለጥፉ
+Dante makes a fingerprint of the first two minutes and asks AcoustID which song it is. AcoustID wants a free key of your own: sign in there, register Dante as an application, copy the key and paste it here.|ዳንቴ ከመጀመሪያዎቹ ሁለት ደቂቃዎች የድምፅ አሻራ ሠርቶ የትኛው ዘፈን እንደሆነ AcoustID ን ይጠይቃል። AcoustID የራስዎን ነፃ ቁልፍ ይፈልጋል፦ እዚያ ይግቡ፣ ዳንቴን እንደ መተግበሪያ ያስመዝግቡ፣ ቁልፉን ቀድተው እዚህ ይለጥፉ።
+Get a free key|ነፃ ቁልፍ አግኝ
+Opens acoustid.org|acoustid.org ን ይከፍታል
+Edit your Quick Settings and add Dante|ፈጣን ቅንብሮችን አስተካክለው ዳንቴን ይጨምሩ
+.m3u, .m3u8 and .pls|.m3u፣ .m3u8 እና .pls
+Backups are saved in Documents/Dante|መጠባበቂያዎች በ Documents/Dante ይቀመጣሉ
+Playlists, likes and play counts stay|ዝርዝሮች፣ የተወደዱና የማዳመጥ ብዛት ይቆያሉ
+Rebuilding the library|ስብስቡን እንደገና በመገንባት ላይ
+You have the latest build you installed|የጫኑት የመጨረሻው ስሪት ነው
+Lines earlier|ስንኞች ቀደም
+Lines later|ስንኞች ዘግየት
+ALAC plays on phones that include Android’s ALAC decoder. DSD is not supported yet.|ALAC የአንድሮይድ ALAC ዲኮደር ባላቸው ስልኮች ላይ ይጫወታል። DSD ገና አይደገፍም።
+Tap to play|ለማጫወት ይንኩ
+Tap when this starts|ይህ ሲጀምር ይንኩ
+Timing saved|ጊዜው ተቀምጧል
+Complete your songs?|ዘፈኖችዎን ያሟሉ?
+New: Dante can fill in what is missing|አዲስ፦ ዳንቴ የጎደለውን መሙላት ይችላል
+It finds missing covers, lyrics, artists and albums online, writes them into the song files and never replaces what is already there. It sends song names only, never your files.|የጎደሉ ሽፋኖችን፣ ግጥሞችን፣ አርቲስቶችንና አልበሞችን በኢንተርኔት ፈልጎ በዘፈኖቹ ፋይል ላይ ይጽፋል፤ ያለውን ፈጽሞ አይተካም። የዘፈን ስሞችን ብቻ ይልካል፣ ፋይሎችዎን ፈጽሞ።
+Turn on, Wi-Fi only|አብራ፣ በ Wi-Fi ብቻ
+Turn on, Wi-Fi and mobile data|አብራ፣ በ Wi-Fi እና በሞባይል ዳታ
+Nothing copied yet. Copy the lyrics first|ገና የተቀዳ የለም። መጀመሪያ ግጥሙን ይቅዱ
+Find them online, paste them, or open a .lrc or text file.|በኢንተርኔት ይፈልጉ፣ ይለጥፉ፣ ወይም .lrc ወይም የጽሑፍ ፋይል ይክፈቱ።
+No lyrics found online|በኢንተርኔት ግጥም አልተገኘም
+Found. Check them and tap Save|ተገኝቷል። አረጋግጠው “አስቀምጥ”ን ይንኩ
+Draw covers instead|ሽፋኖችን ሣል
+Song battle|የዘፈን ፍልሚያ
+Can’t choose|መምረጥ አልቻልኩም
+Pick a winner a few times and your ranking builds up here.|ጥቂት ጊዜ አሸናፊ ይምረጡ፤ ደረጃዎ እዚህ ይገነባል።
+Share the picture|ምስሉን አጋራ
+For|ለወደፊቱ
+later you|እርስዎ
+Put a playlist away with a note and choose a day. Until then nobody sees what is in it, and Dante tells you when it can be opened.|አንድ ዝርዝር ከማስታወሻ ጋር ያስቀምጡና ቀን ይምረጡ። እስከዚያ ውስጡን ማንም አያይም፤ ሲደርስ ዳንቴ ይነግርዎታል።
+Seal a playlist|ዝርዝር አሽግ
+Open the playlist|ዝርዝሩን ክፈት
+Draw a cover|ሽፋን ሣል
+Guess the song|ዘፈኑን ገምት
+Name|ያንን ዘፈን
+that song|ጥራ
+Ten songs from your own library. The faster you name one, the more it counts.|ከራስዎ ስብስብ አሥር ዘፈኖች። በፈጠኑ ቁጥር ነጥቡ ይበልጣል።
+Hear it again|እንደገና ስማ
+Play again|እንደገና ተጫወት
+Levels|ደረጃዎች
+The songs|ዘፈኖቹ
+Time capsules|የጊዜ ሣጥኖች
+Time capsule|የጊዜ ሣጥን
+Cover maker|ሽፋን ሠሪ
+Write the name on it|ስሙን ጻፍበት
+Make one for every song without a cover|ሽፋን ለሌለው ዘፈን ሁሉ ሥራ
+Another|ሌላ
+Party|ድግስ
+How it works|እንዴት ይሠራል
+Finding the beat in your songs|የዘፈኖችዎን ምት በመፈለግ ላይ
+It goes on in the background, once per song. You can start with what is ready.|ከበስተጀርባ ይቀጥላል፣ ለአንድ ዘፈን አንዴ ብቻ። በተዘጋጁት መጀመር ይችላሉ።
+How wild|ምን ያህል ይሙቅ
+Start the party|ድግሱን ጀምር
+The set|የዘፈኖቹ ቅደም ተከተል
+Cut a ringtone|የስልክ ጥሪ ቁረጥ
+Soft start and end|ለስላሳ መጀመሪያና መጨረሻ
+Fades in and out|ቀስ ብሎ ይገባል፣ ቀስ ብሎ ይወጣል
+Or start at a line|ወይም ከአንድ ስንኝ ይጀምሩ
+Cut the sound while held|ሲጫኑ ድምፁን ዝጋ
+Hold to cut|ለመዝጋት ይያዙ
+Spin back|ወደ ኋላ አሽከርክር
+Brake|አቁም
+Easy|ቀላል
+Hard|ከባድ
+Wild|የጋለ
+Slow|ቀስ
+burn|ብሎ ሞቅ
+Hands|እጅ
+up|ወደ ላይ
+in|ይነሳ
+Songs you play a lot, from the loud part|ብዙ የሚያጫውቷቸው፣ ከሞቀው ክፍል
+Anything you have played|ያጫወቱት ማንኛውም
+Your whole library, two seconds at a time|ሙሉ ስብስብዎ፣ ሁለት ሁለት ሰከንድ
+What is this?|ይህ ምንድን ነው?
+Not this time|አሁን አልሆነም
+Tap the shape to hear it again|እንደገና ለመስማት ቅርጹን ይንኩ
+You need a few more songs for this|ለዚህ ጥቂት ተጨማሪ ዘፈኖች ያስፈልጋሉ
+Rings|ቀለበቶች
+Dunes|አሸዋማ ኮረብታ
+Tiles|ሰድር
+Bloom|አበባ
+Arches|ቅስቶች
+Use this cover|ይህን ሽፋን ተጠቀም
+Cover saved|ሽፋኑ ተቀምጧል
+The cover could not be saved|ሽፋኑ ሊቀመጥ አልቻለም
+Songs of one album share a cover|የአንድ አልበም ዘፈኖች አንድ ሽፋን ይጋራሉ
+Each song gets its own picture, drawn from how it sounds. Dante can find real covers online too, under Complete my songs; this is for the ones nobody has.|እያንዳንዱ ዘፈን ከድምፁ የተሣለ የራሱን ምስል ያገኛል። ዳንቴ እውነተኛ ሽፋኖችን “ዘፈኖቼን አሟላ” ውስጥ በኢንተርኔት ማግኘት ይችላል፤ ይህ ግን ማንም ሽፋን ለሌለው ነው።
+A mix of all looks|የሁሉም ዓይነት ድብልቅ
+All in this look|ሁሉንም በዚህ ዓይነት
+Turn the record with your finger|ሸክላውን በጣትዎ ያሽከርክሩ
+Putting the record on|ሸክላውን በማስቀመጥ ላይ
+This song cannot be scratched|ይህን ዘፈን ማሽከርከር አይቻልም
+One second|አንድ ሰከንድ
+Scratch the cover|ሽፋኑን አሽከርክር
+Turn it like a record|እንደ ሸክላ ያዙሩት
+How a party works|ድግሱ እንዴት ይሠራል
+Dante finds the beat of each song and picks songs whose tempos fit. Near the end of one it lays the next over it, beat on beat, and trades the basses halfway, like a DJ.|ዳንቴ የእያንዳንዱን ዘፈን ምት አግኝቶ ፍጥነታቸው የሚስማሙትን ይመርጣል። አንዱ ሊያልቅ ሲል ቀጣዩን በምቱ ላይ ያሳርፋል፤ በመሃልም ባሶቹን ይለዋውጣል፣ እንደ ዲጄ።
+When two tempos are too far apart, the old song echoes away and the next one starts on the beat.|ፍጥነታቸው በጣም ሲራራቅ የቀድሞው ዘፈን እያስተጋባ ይጠፋል፣ ቀጣዩም በምቱ ላይ ይጀምራል።
+You can skip, pause or change the queue as usual. To have blends without a party, turn on DJ blend in Playback.|እንደወትሮው መዝለል፣ ማቆም ወይም ተራውን መቀየር ይችላሉ። ያለ ድግስ ለማደባለቅ በ“ማጫወት” ውስጥ የዲጄ ቅይጥን ያብሩ።
+Too few songs with a steady beat|ቋሚ ምት ያላቸው ዘፈኖች ጥቂት ናቸው
+Listening to your songs|ዘፈኖችዎን በማዳመጥ ላይ
+Give it a minute to find some beats|ምቶችን እስኪያገኝ አንድ ደቂቃ ይስጡት
+Mixing in the next song|ቀጣዩን ዘፈን በማደባለቅ ላይ
+DJ blend|የዲጄ ቅይጥ
+Mixes songs beat on beat, like a DJ|ዘፈኖችን ምት በምት ያደባልቃል፣ እንደ ዲጄ
+Blend length|የቅይጥ ርዝመት
+Short|አጭር
+Long|ረጅም
+Songs whose beats fit, mixed together|ምታቸው የሚስማማ ዘፈኖች ተደባልቀው
+S Pen|ኤስ ፔን
+S Pen button|የኤስ ፔን አዝራር
+One press plays or pauses, two skip|አንድ ጫና ያጫውታል ወይም ያቆማል፣ ሁለት ይዘላል
+Samsung only passes the button on once you allow it: open Settings, Advanced features, S Pen, then S Pen remote or Air actions, and turn on Dante under App actions.|ሳምሰንግ አዝራሩን የሚያስተላልፈው ሲፈቅዱ ብቻ ነው፦ Settings፣ Advanced features፣ S Pen፣ ከዚያ S Pen remote ወይም Air actions ይክፈቱና በApp actions ሥር ዳንቴን ያብሩ።
+There you can also give one and two presses another job: previous song, like, or ten seconds back or ahead. It works while Dante is on the screen; elsewhere Samsung’s own music action answers.|እዚያ ለአንድና ለሁለት ጫና ሌላ ሥራ መስጠት ይችላሉ፦ ያለፈው ዘፈን፣ መውደድ፣ ወይም አሥር ሰከንድ ወደ ኋላና ወደ ፊት። ዳንቴ በስክሪኑ ላይ ሲሆን ይሠራል፤ ሌላ ቦታ የሳምሰንግ የራሱ የሙዚቃ ድርጊት ይመልሳል።
+Use it as|እንደ ምን ይጠቀሙበት
+Ringtone|የስልክ ጥሪ
+Notification sound|የማሳወቂያ ድምፅ
+Alarm sound|የማንቂያ ድምፅ
+Only save it|አስቀምጥ ብቻ
+Choose it later, or for one contact|በኋላ ይምረጡት፣ ወይም ለአንድ ሰው
+Cut it|ቁረጥ
+Cutting|በመቁረጥ ላይ
+Start, a little earlier|መጀመሪያ፣ ትንሽ ቀደም
+Start, a little later|መጀመሪያ፣ ትንሽ ዘግየት
+End, a little earlier|መጨረሻ፣ ትንሽ ቀደም
+End, a little later|መጨረሻ፣ ትንሽ ዘግየት
+Android did not allow saving|አንድሮይድ ማስቀመጥን አልፈቀደም
+That part could not be cut|ያ ክፍል ሊቆረጥ አልቻለም
+Saved. One permission is left|ተቀምጧል። አንድ ፈቃድ ይቀራል
+You can also pick it yourself in the phone’s sound settings. It is in the list.|በስልኩ የድምፅ ቅንብር ውስጥ ራስዎ ሊመርጡት ይችላሉ። በዝርዝሩ ውስጥ አለ።
+Saved. Choose it in the phone’s sound settings|ተቀምጧል። በስልኩ የድምፅ ቅንብር ይምረጡት
+Saved in your phone’s sounds|በስልክዎ ድምፆች ውስጥ ተቀምጧል
+It is your ringtone now|አሁን የስልክዎ ጥሪ ነው
+It is your notification sound now|አሁን የማሳወቂያ ድምፅዎ ነው
+It is your alarm sound now|አሁን የማንቂያ ድምፅዎ ነው
+To make it your ringtone, Android wants you to allow Dante to change system settings. The next page has the switch; then come back with Back.|የስልክዎ ጥሪ ለማድረግ አንድሮይድ ዳንቴ የስልኩን ቅንብር እንዲቀይር ፈቃድ ይፈልጋል። ማብሪያው በሚቀጥለው ገጽ ላይ ነው፤ ከዚያ ይመለሱ።
+To make it your notification sound, Android wants you to allow Dante to change system settings. The next page has the switch; then come back with Back.|የማሳወቂያ ድምፅ ለማድረግ አንድሮይድ ዳንቴ የስልኩን ቅንብር እንዲቀይር ፈቃድ ይፈልጋል። ማብሪያው በሚቀጥለው ገጽ ላይ ነው፤ ከዚያ ይመለሱ።
+To make it your alarm sound, Android wants you to allow Dante to change system settings. The next page has the switch; then come back with Back.|የማንቂያ ድምፅ ለማድረግ አንድሮይድ ዳንቴ የስልኩን ቅንብር እንዲቀይር ፈቃድ ይፈልጋል። ማብሪያው በሚቀጥለው ገጽ ላይ ነው፤ ከዚያ ይመለሱ።
+Battle|ፍልሚያ
+Your top 50|የእርስዎ ምርጥ 50
+My top|የእኔ ምርጥ
+Tap the song you like more|ይበልጥ የሚወዱትን ይንኩ
+This one|ይህኛው
+Listen|ስማ
+Stop|አቁም
+It is time|ጊዜው ደርሷል
+Ready to open|ለመክፈት ዝግጁ
+Opens tomorrow|ነገ ይከፈታል
+Leave it sealed|እንደታሸገ ይቆይ
+Break the seal now|አሁኑኑ ክፈት
+Open it early?|ቀድሞ ይከፈት?
+It cannot be sealed again as it was.|እንደነበረው መልሶ ማሸግ አይቻልም።
+Yes, open it|አዎ፣ ክፈት
+No, wait|አይ፣ ልጠብቅ
+Make a playlist first|መጀመሪያ ዝርዝር ይሥሩ
+A time capsule holds one of your playlists. Choose some songs, add them to a new playlist, then come back.|የጊዜ ሣጥን ከዝርዝሮችዎ አንዱን ይይዛል። ዘፈኖችን ይምረጡ፣ ወደ አዲስ ዝርዝር ይጨምሩና ይመለሱ።
+Which playlist?|የትኛው ዝርዝር?
+It leaves your library until the day comes|ቀኑ እስኪደርስ ከስብስብዎ ይወጣል
+When may it open?|መቼ ይከፈት?
+In a month|ከአንድ ወር በኋላ
+In three months|ከሦስት ወር በኋላ
+In six months|ከስድስት ወር በኋላ
+In a year|ከአንድ ዓመት በኋላ
+New Year|የፈረንጆች አዲስ ዓመት
+Enkutatash|እንቁጣጣሽ
+Another day|ሌላ ቀን
+A note for that day|ለዚያ ቀን ማስታወሻ
+What should you remember?|ምን እንዲያስታውሱ ይፈልጋሉ?
+Seal|አሽግ
+Seal it without a note|ያለ ማስታወሻ አሽግ
+Seal as a time capsule|እንደ ጊዜ ሣጥን አሽግ
+Put it away until a day you choose|እስከመረጡት ቀን ያስቀምጡት
+Put a playlist away until a day you choose|ዝርዝርን እስከመረጡት ቀን ያስቀምጡ
+Saved as a playlist|እንደ ዝርዝር ተቀምጧል
+Pages|ገጾች
+All swipes and taps, moving|ሁሉም ምልክቶች በእንቅስቃሴ
+Bass, bands and presets for each output|ባስ፣ ባንዶችና ዝግጁ ቅንብሮች ለእያንዳንዱ ውጤት
+Theme, font, corners, gradient, colours from the cover|ገጽታ፣ ፊደል፣ ማዕዘን፣ ቀለሞች ከሽፋኑ
+Undo|መልስ
+Earlier queues|ቀደምት ተራዎች
+Pick one up where it stopped|ካቆመበት ይቀጥሉ
+When you start something else, the queue you had is kept here with the exact spot.|ሌላ ነገር ሲያጫውቱ የነበረው ተራ ከቆመበት ቦታ ጋር እዚህ ይቀመጣል።
+Back where you were|ወደ ነበሩበት ተመልሰዋል
+Shuffle on|ማደባለቅ በርቷል
+Shuffle off|ማደባለቅ ጠፍቷል
+Playlist deleted|ዝርዝሩ ተሰርዟል
+Start, end and volume|መጀመሪያ፣ መጨረሻና ድምፅ
+Skip an intro, fix a quiet song|መግቢያ ይዝለሉ፣ ዝቅ ያለ ዘፈን ያስተካክሉ
+Changed for this song|ለዚህ ዘፈን ተቀይሯል
+Starts at|የሚጀምረው
+Ends at|የሚያበቃው
+Hear the start|መጀመሪያውን ስማ
+Hear the end|መጨረሻውን ስማ
+Start, a little earlier|መጀመሪያ፣ ትንሽ ቀደም
+Start, a little later|መጀመሪያ፣ ትንሽ ዘግየት
+End, a little earlier|መጨረሻ፣ ትንሽ ቀደም
+End, a little later|መጨረሻ፣ ትንሽ ዘግየት
+Skip the quiet start|ጸጥ ያለውን መጀመሪያ ዝለል
+Leave out the silence at the end|በመጨረሻው ያለውን ጸጥታ ተው
+Start where it is playing now|አሁን ከሚጫወትበት ጀምር
+Volume of this song|የዚህ ዘፈን ድምፅ
+Louder than it was recorded. The loudest moments are held back so nothing cracks.|ከተቀረጸው በላይ ከፍ ያለ። ድምፁ እንዳይሰነጠቅ በጣም ከፍ ያሉት ቦታዎች ይገደባሉ።
+Quieter than it was recorded.|ከተቀረጸው ዝቅ ያለ።
+Too quiet next to your other songs? Turn it up here.|ከሌሎች ዘፈኖችዎ ጋር ሲነጻጸር ዝቅ ይላል? እዚህ ከፍ ያድርጉት።
+As it was|እንደነበረው
+Back to how it was|እንደነበረው ተመልሷል
+The file on your phone stays as it is. Only Dante plays it this way.|በስልክዎ ያለው ፋይል አይቀየርም። እንዲህ የሚያጫውተው ዳንቴ ብቻ ነው።
+Mood map|የስሜት ካርታ
+Clear the line|መስመሩን አጥፋ
+New|አዲስ
+Old|የቆየ
+Calm|ረጋ ያለ
+Wild|የጋለ
+Your songs, calm to wild and old to new|ዘፈኖችዎ፣ ከረጋ እስከ የጋለ፣ ከቆየ እስከ አዲስ
+Draw a line with your finger. Dante plays the songs along it, in that order. Tap a dot to see which song it is.|በጣትዎ መስመር ይሳሉ። ዳንቴ በመስመሩ ላይ ያሉትን ዘፈኖች በቅደም ተከተል ያጫውታል። የትኛው ዘፈን እንደሆነ ለማየት ነጥብ ይንኩ።
+No songs there. Try a longer line|እዚያ ዘፈን የለም። ረዘም ያለ መስመር ይሞክሩ
+Saved in Playlists|በዝርዝሮች ውስጥ ተቀምጧል
+Dante listens to each song once to learn how calm or wild it is. The map appears when at least 12 songs are done.|ዳንቴ እያንዳንዱን ዘፈን አንድ ጊዜ ሰምቶ ምን ያህል የረጋ ወይም የጋለ እንደሆነ ያውቃል። ቢያንስ 12 ዘፈኖች ሲጠናቀቁ ካርታው ይታያል።
+Memory lane|የትዝታ መንገድ
+Any month|ማንኛውም ወር
+What you played then|ያኔ ያጫወቷቸው
+Every month you listen gets a place here, with the songs you played then. Yours begins with the first song you finish.|የሚያዳምጡበት እያንዳንዱ ወር ያኔ ካጫወቷቸው ዘፈኖች ጋር እዚህ ቦታ ያገኛል። የእርስዎ የሚጀምረው በመጀመሪያው ጨርሰው በሰሙት ዘፈን ነው።
+One-hand mode|የአንድ እጅ አጠቃቀም
+Pull the bottom buttons down to bring the top to your thumb|የታችኞቹን አዝራሮች ወደ ታች ይጎትቱ፤ የላይኛው ክፍል ወደ አውራ ጣትዎ ይመጣል
+Save the mix as one file|ድብልቁን እንደ አንድ ፋይል አስቀምጥ
+To share, or play in the car|ለማጋራት ወይም በመኪና ለማጫወት
+With every blend in it, ready to share|ከሁሉም ሽግግሮች ጋር፣ ለማጋራት ዝግጁ
+It is made in the background while you go on using Dante. An hour of music takes a few minutes and about 85 MB.|ዳንቴን እየተጠቀሙ ከበስተጀርባ ይዘጋጃል። የአንድ ሰዓት ሙዚቃ ጥቂት ደቂቃዎችና 85 ሜባ ገደማ ይወስዳል።
+Saving your mix|ድብልቅዎ እየተቀመጠ ነው
+Your mix is ready|ድብልቅዎ ዝግጁ ነው
+Your mix is saved in Music/Dante|ድብልቅዎ በMusic/Dante ተቀምጧል
+Not enough free space for the mix|ለድብልቁ በቂ ባዶ ቦታ የለም
+The mix could not be saved|ድብልቁን ማስቀመጥ አልተቻለም
+Stop saving the mix?|ድብልቁን ማስቀመጥ ይቁም?
+Keep going|ቀጥል
+Stop|አቁም
+Make a new one|አዲስ ሥራ
+Moss|ሞስ
+Lilac|ሊላ
+Slate|ስሌት
+Cobalt|ኮባልት
+Pop|ፖፕ
+Shapes|ቅርጾች
+songs|ዘፈኖች
+Plain light|ንጹህ ብሩህ
+Plain dark|ንጹህ ጨለማ
+Plain light, no tint|ንጹህ ብሩህ፣ ያለ ቀለም
+Plain dark, no tint|ንጹህ ጨለማ፣ ያለ ቀለም

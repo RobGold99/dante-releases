@@ -1,0 +1,21 @@
+title: Arrange the Library
+---
+<div style="position: absolute; inset: 0; overflow-y: auto; scrollbar-width: none; box-sizing: border-box; padding: 44px 0 28px; display: flex; flex-direction: column">
+<header style="flex: none; height: 50px; margin-bottom: 14px; display: flex; align-items: center; gap: 14px; padding: 0 16px"><button aria-label="Back" onClick="{{goBack}}" style="[[IB]]; border-radius: 50%; background: var(--s2)">[[i:back]]</button><h1 class="h1" style="font-size: 28px">Arrange the Library</h1></header>
+<p style="flex: none; margin: 0 24px 16px; font-size: 16px; line-height: 1.4; color: var(--mu)">Drag to change the order. The star opens first, the eye hides.</p>
+<div style="flex: none; margin: 0 16px; display: flex; flex-direction: column"><sc-for list="{{rows}}" as="r" key="r.k"><div data-row="{{ r.k }}" style="position: relative; height: 77px"><div class="{{ r.cls }}" style="height: 74px; padding: 0 6px 0 4px; gap: 2px"><button data-g="grip" data-own data-still aria-label="Drag to reorder" style="touch-action: none; [[IB]]; height: 74px; cursor: grab; color: var(--mu)">[[i:grip:24]]</button><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; opacity: {{ r.o }}"><span style="font-size: 18px; font-weight: 700">{{ r.n }}</span><span style="font-size: 14px; color: var(--mu)">{{ r.s }}</span></span><button aria-label="Open this first" aria-pressed="{{ r.first }}" onClick="{{ r.star }}" style="[[IB]]; color: {{ r.sc }}">[[i:r.sd:26]]</button><button aria-label="Show or hide" aria-pressed="{{ r.on }}" onClick="{{ r.eye }}" style="[[IB]]; color: {{ r.ec }}">[[i:r.ed:24]]</button></div></div></sc-for></div>
+<button class="b2" onClick="{{back1}}" style="align-self: center; margin-top: 18px">Back to normal</button>
+</div>
+===
+  put1(o) { const S = DB.secs(); this.put2({ o: S.all, h: S.hid, f: S.first, ...o }); }
+  put2(o) { DB.put('Library tabs', o); }
+  gest() {
+    const H = 77, all = () => [...this.rt.querySelectorAll('[data-row]')];
+    return { grip: { can: a => a === 'y',
+      move: (x, y, n) => { const w = n.closest('[data-row]'), L = all(), i = L.indexOf(w), j = Math.max(0, Math.min(L.length - 1, i + Math.round(y / H))); if (this.jj !== undefined && this.jj !== j) this.buzz(5); this.jj = j; w.style.zIndex = 5; w.style.transform = 'translateY(' + y + 'px) scale(1.02)'; w.firstElementChild.style.background = 'var(--s3)'; L.forEach((m, q) => { if (m !== w) { m.style.transition = this.calm() ? 'none' : 'transform .18s'; m.style.transform = q > i && q <= j ? 'translateY(-77px)' : q < i && q >= j ? 'translateY(77px)' : ''; } }); },
+      end: async (x, y, v, n) => { const w = n.closest('[data-row]'), L = all(), i = L.indexOf(w), j = this.jj ?? i; this.jj = undefined; await this.glide(w, 'translateY(' + (j - i) * H + 'px)', 140); L.forEach(m => { m.style.transition = 'none'; m.style.transform = ''; m.style.zIndex = ''; m.firstElementChild.style.background = ''; }); const o = DB.secs().all.slice(), g = o.splice(i, 1)[0]; o.splice(j, 0, g); this.put1({ o }); } } };
+  }
+  renderVals() {
+    const k = this.tok('home'), S = DB.secs(), N = { songs: ['Songs', DB.L.length], albums: ['Albums', DB.albums.length], artists: ['Artists', DB.artists.length], playlists: ['Playlists', DB.lists.length + 1], folders: ['Folders', DB.folders.length] };
+    return { ...k, ...this.dock('', k), back1: () => { this.put2({}); this.say('Back to the usual order'); }, rows: S.all.map((x, i) => { const hid = S.hid.includes(x), first = S.first === x; return { k: x, n: N[x][0], s: hid ? 'Hidden' : first ? 'Opens first' : String(N[x][1]), cls: 'it' + (i ? '' : ' a') + (i === S.all.length - 1 ? ' z' : ''), o: hid ? .5 : 1, first, on: !hid, sd: first ? this.P.starF : this.P.star, sc: first ? 'var(--ac)' : 'var(--mu)', ed: hid ? this.P.eyeoff : this.P.eye, ec: hid ? 'var(--mu)' : 'var(--tx)', star: () => this.put1({ f: x, h: S.hid.filter(y => y !== x) }), eye: () => { if (!hid && S.shown.length < 2) return this.say('Keep at least one'); this.put1({ h: hid ? S.hid.filter(y => y !== x) : [...S.hid, x] }); } }; }) };
+  }
